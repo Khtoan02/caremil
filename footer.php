@@ -32,13 +32,13 @@
 
 				<!-- Contact -->
 				<div class="space-y-2 text-sm">
-					<a href="tel:+84985391881" class="flex items-center gap-2 text-gray-700 hover:text-accent-600 transition">
+					<a href="tel:0869858268" class="flex items-center gap-2 text-gray-700 hover:text-accent-600 transition">
 						<i class="fas fa-phone text-accent-600"></i>
-						<span class="font-medium">(+84) 985 39 18 81</span>
+						<span class="font-medium">0869 858 268</span>
 					</a>
-					<a href="mailto:cskh@npfood.vn" class="flex items-center gap-2 text-gray-700 hover:text-accent-600 transition">
+					<a href="mailto:cskh.dawnbridge@gmail.com" class="flex items-center gap-2 text-gray-700 hover:text-accent-600 transition">
 						<i class="fas fa-envelope text-accent-600"></i>
-						<span>cskh@npfood.vn</span>
+						<span>cskh.dawnbridge@gmail.com</span>
 					</a>
 				</div>
 

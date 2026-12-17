@@ -674,8 +674,8 @@
                     </div>
                     <div class="bg-blue-50 rounded-2xl p-4 border border-blue-100 inline-block w-full">
                         <p class="text-xs text-gray-500 uppercase font-bold mb-1">Tổng đài CSKH</p>
-                        <p class="text-2xl font-black text-brand-pink">(+84) 985 39 18 81</p>
-                        <p class="text-sm text-brand-navy font-bold mt-1">cskh@npfood.vn</p>
+                        <p class="text-2xl font-black text-brand-pink">0869 858 268</p>
+                        <p class="text-sm text-brand-navy font-bold mt-1">cskh.dawnbridge@gmail.com</p>
                     </div>
                     <div class="flex justify-center lg:justify-start space-x-3 mt-4">
                         <a href="https://www.facebook.com/caremilvietnam/" target="_blank" class="w-10 h-10 rounded-full bg-brand-navy text-white flex items-center justify-center hover:bg-brand-blue transition"><i class="fab fa-facebook-f"></i></a>
