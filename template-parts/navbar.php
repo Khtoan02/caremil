@@ -20,7 +20,6 @@ if ( $is_caremil_landing ) {
 	$menu_items = array(
 		array( 'url' => '#khoa-hoc', 'label' => 'Khoa Học' ),
 		array( 'url' => '#loi-ich', 'label' => 'Lợi Ích' ),
-		array( 'url' => '#bang-thanh-phan', 'label' => 'Thành Phần' ),
 		array( 'url' => '#huong-dan', 'label' => 'Cách Dùng' ),
 		array( 'url' => home_url( '/cua-hang' ), 'label' => 'Sản Phẩm' ),
 		array( 'url' => home_url( '/lien-he' ), 'label' => 'Liên Hệ' ),

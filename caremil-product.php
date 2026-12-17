@@ -619,42 +619,6 @@
         </div>
     </section>
 
-    <!-- 9. DETAILED INGREDIENTS (Gatekeeper) -->
-    <section id="bang-thanh-phan" class="py-12 lg:py-20 bg-white relative">
-        <div class="container mx-auto px-4 lg:px-6">
-            <div class="text-center mb-8 lg:mb-10 reveal">
-                <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-4">Chi Tiết Thành Phần</h2>
-                <p class="text-sm lg:text-lg text-gray-600 max-w-2xl mx-auto">Công bố minh bạch bảng thành phần dinh dưỡng.</p>
-            </div>
-            <div id="ingredients-lock" class="text-center py-6 lg:py-10">
-                <div class="bg-blue-50 border-2 border-brand-blue/20 rounded-3xl p-6 lg:p-8 max-w-3xl mx-auto shadow-sm">
-                    <div class="text-3xl lg:text-4xl mb-4 text-brand-blue"><i class="fas fa-user-md"></i></div>
-                    <h3 class="text-xl lg:text-2xl font-display font-bold text-brand-navy mb-3 lg:mb-4">Thông Tin Chuyên Sâu</h3>
-                    <p class="text-sm lg:text-base text-gray-600 mb-6">Xác nhận bạn quan tâm đến các thông tin dinh dưỡng chuyên sâu.</p>
-                    <button onclick="openExpertModal()" class="bg-brand-blue text-white font-bold py-2 lg:py-3 px-6 lg:px-8 rounded-full shadow-lg hover:bg-blue-400 transition transform hover:scale-105 flex items-center gap-2 mx-auto text-sm lg:text-base"><i class="fas fa-eye"></i> Xem Chi Tiết</button>
-                </div>
-            </div>
-            <div id="ingredients-container" class="hidden">
-                <div class="flex overflow-x-auto hide-scrollbar pb-4 space-x-3 mb-6 lg:mb-10 lg:justify-center px-1 snap-x">
-                    <button onclick="switchTab('nutrition')" id="tab-nutrition" class="tab-btn active flex-shrink-0 snap-center px-5 py-2 lg:px-8 lg:py-3 rounded-full bg-gray-100 text-gray-500 font-bold font-display text-sm lg:text-lg whitespace-nowrap">DINH DƯỠNG</button>
-                    <button onclick="switchTab('vitamins')" id="tab-vitamins" class="tab-btn flex-shrink-0 snap-center px-5 py-2 lg:px-8 lg:py-3 rounded-full bg-gray-100 text-gray-500 font-bold font-display text-sm lg:text-lg whitespace-nowrap">VITAMINS</button>
-                    <button onclick="switchTab('minerals')" id="tab-minerals" class="tab-btn flex-shrink-0 snap-center px-5 py-2 lg:px-8 lg:py-3 rounded-full bg-gray-100 text-gray-500 font-bold font-display text-sm lg:text-lg whitespace-nowrap">KHOÁNG CHẤT</button>
-                    <button onclick="switchTab('other')" id="tab-other" class="tab-btn flex-shrink-0 snap-center px-5 py-2 lg:px-8 lg:py-3 rounded-full bg-gray-100 text-gray-500 font-bold font-display text-sm lg:text-lg whitespace-nowrap">THÀNH PHẦN KHÁC</button>
-                </div>
-                <div class="bg-brand-soft rounded-3xl lg:rounded-[40px] p-4 lg:p-12 shadow-soft reveal delay-200">
-                    <div id="content-nutrition" class="tab-content active">
-                        <h3 class="text-lg lg:text-2xl font-display font-bold text-brand-navy mb-2 text-center">Thông Tin Dinh Dưỡng</h3>
-                        <p class="text-center text-gray-500 mb-4 lg:mb-6 font-medium text-xs lg:text-base">Serving Size: 3 scoops (36g) • Servings: 22</p>
-                        <div class="overflow-x-auto"><table class="w-full text-left border-collapse nutrition-table bg-white rounded-xl lg:rounded-2xl overflow-hidden shadow-sm text-xs md:text-sm lg:text-base min-w-[500px]"><thead class="bg-brand-blue text-white"><tr><th class="p-3 lg:p-4">Thành phần</th><th class="p-3 lg:p-4 text-center">Đơn vị</th><th class="p-3 lg:p-4 text-right">Per 100g</th><th class="p-3 lg:p-4 text-right">Per Serving</th></tr></thead><tbody class="text-gray-600"><tr class="border-b hover:bg-blue-50"><td class="p-3 lg:p-4 font-bold text-brand-navy">Energy</td><td class="p-3 lg:p-4 text-center">kcal</td><td class="p-3 lg:p-4 text-right">389</td><td class="p-3 lg:p-4 text-right">140</td></tr><tr class="border-b hover:bg-blue-50 bg-gray-50/50"><td class="p-3 lg:p-4 font-bold">Fat</td><td class="p-3 lg:p-4 text-center">g</td><td class="p-3 lg:p-4 text-right">11.5</td><td class="p-3 lg:p-4 text-right">4.1</td></tr><tr class="border-b hover:bg-blue-50"><td class="p-3 lg:p-4 font-bold">MCT Oil (added)</td><td class="p-3 lg:p-4 text-center">-</td><td class="p-3 lg:p-4 text-right">Included</td><td class="p-3 lg:p-4 text-right">Included</td></tr></tbody></table></div>
-                    </div>
-                    <div id="content-vitamins" class="tab-content"><h3 class="text-lg lg:text-2xl font-display font-bold text-brand-navy mb-4 lg:mb-6 text-center">24 Vitamin & Khoáng Chất</h3><div class="overflow-x-auto"><table class="w-full text-left border-collapse nutrition-table bg-white rounded-xl lg:rounded-2xl overflow-hidden shadow-sm text-xs md:text-sm lg:text-base min-w-[500px]"><thead class="bg-brand-blue text-white"><tr><th class="p-3 lg:p-4">Thành phần</th><th class="p-3 lg:p-4 text-center">Đơn vị</th><th class="p-3 lg:p-4 text-right">Per 100g</th><th class="p-3 lg:p-4 text-right">Per Serving</th></tr></thead><tbody class="text-gray-600"><tr class="border-b hover:bg-blue-50"><td class="p-3 lg:p-4 font-bold">Vitamin A</td><td class="p-3 lg:p-4 text-center">mcg</td><td class="p-3 lg:p-4 text-right">540.0</td><td class="p-3 lg:p-4 text-right">194.4</td></tr><tr class="border-b hover:bg-blue-50"><td class="p-3 lg:p-4 font-bold">Folic Acid (Vit B9)</td><td class="p-3 lg:p-4 text-center">mcg</td><td class="p-3 lg:p-4 text-right">165.0</td><td class="p-3 lg:p-4 text-right">59.4</td></tr></tbody></table></div></div>
-                    <div id="content-minerals" class="tab-content"><h3 class="text-lg lg:text-2xl font-display font-bold text-brand-navy mb-4 lg:mb-6 text-center">Khoáng Chất Thiết Yếu</h3><div class="overflow-x-auto"><table class="w-full text-left border-collapse nutrition-table bg-white rounded-xl lg:rounded-2xl overflow-hidden shadow-sm text-xs md:text-sm lg:text-base min-w-[500px]"><thead class="bg-brand-blue text-white"><tr><th class="p-3 lg:p-4">Thành phần</th><th class="p-3 lg:p-4 text-center">Đơn vị</th><th class="p-3 lg:p-4 text-right">Per 100g</th><th class="p-3 lg:p-4 text-right">Per Serving</th></tr></thead><tbody class="text-gray-600"><tr class="border-b hover:bg-blue-50 bg-gray-50/50"><td class="p-3 lg:p-4 font-bold text-brand-navy">Calcium</td><td class="p-3 lg:p-4 text-center">mg</td><td class="p-3 lg:p-4 text-right font-bold">535.7</td><td class="p-3 lg:p-4 text-right font-bold">192.9</td></tr></tbody></table></div></div>
-                    <div id="content-other" class="tab-content"><h3 class="text-lg lg:text-2xl font-display font-bold text-brand-navy mb-4 lg:mb-6 text-center">Thành Phần Khác</h3><div class="overflow-x-auto"><table class="w-full text-left border-collapse nutrition-table bg-white rounded-xl lg:rounded-2xl overflow-hidden shadow-sm text-xs md:text-sm lg:text-base min-w-[500px]"><thead class="bg-brand-blue text-white"><tr><th class="p-3 lg:p-4">Thành phần</th><th class="p-3 lg:p-4 text-center">Đơn vị</th><th class="p-3 lg:p-4 text-right">Per 100g</th><th class="p-3 lg:p-4 text-right">Per Serving</th></tr></thead><tbody class="text-gray-600"><tr class="border-b hover:bg-blue-50"><td class="p-3 lg:p-4 font-bold text-brand-navy">Probiotic (L. acidophilus & B. lactis)</td><td class="p-3 lg:p-4 text-center">cfu</td><td class="p-3 lg:p-4 text-right">1 x 10<sup>9</sup></td><td class="p-3 lg:p-4 text-right">360 x 10<sup>6</sup></td></tr></tbody></table></div><div class="mt-4 lg:mt-8 pt-4 border-t border-gray-100 text-center"><p class="text-xs lg:text-sm text-gray-500 italic mb-2">Thành phần: Pea Protein Isolate, Vegetable Oil, Fibregum™, Vanilla.</p></div></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- 10. PREPARATION -->
     <section id="huong-dan" class="py-12 lg:py-24 bg-white relative overflow-hidden">
         <!-- ... same content as before ... -->
@@ -767,29 +731,10 @@
         </div>
     </footer>
 
-    <!-- 13. MODALS -->
-    
-    <!-- Expert Confirmation Modal -->
-    <div id="expert-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-6 lg:p-8 text-center relative border-4 border-brand-blue mx-4">
-            <div class="w-16 h-16 lg:w-20 lg:h-20 bg-brand-blue/10 rounded-full flex items-center justify-center mx-auto mb-4 lg:mb-6 text-3xl lg:text-4xl text-brand-blue"><i class="fas fa-user-shield"></i></div>
-            <h3 class="text-xl lg:text-2xl font-display font-black text-brand-navy mb-3 lg:mb-4">Thông Báo Quan Trọng</h3>
-            <p class="text-sm lg:text-base text-gray-600 mb-6 leading-relaxed">Nội dung dành cho <strong>Nhân viên Y tế</strong> hoặc <strong>Người tìm hiểu chuyên sâu</strong>.</p>
-            <div class="flex flex-col sm:flex-row gap-3 lg:gap-4 justify-center"><button onclick="closeExpertModal()" class="px-6 py-2 lg:py-3 rounded-full border-2 border-gray-300 text-gray-500 font-bold hover:bg-gray-100 transition text-sm lg:text-base">Quay Lại</button><button onclick="confirmExpert()" class="px-6 py-2 lg:py-3 rounded-full bg-brand-blue text-white font-bold hover:bg-blue-400 transition shadow-lg text-sm lg:text-base">Xác Nhận</button></div>
-        </div>
-    </div>
-
     <!-- Scripts -->
     <script>
         function reveal() { var reveals = document.querySelectorAll(".reveal"); for (var i = 0; i < reveals.length; i++) { var windowHeight = window.innerHeight; var elementTop = reveals[i].getBoundingClientRect().top; var elementVisible = 50; if (elementTop < windowHeight - elementVisible) { reveals[i].classList.add("active"); } } }
         window.addEventListener("scroll", reveal); reveal();
-        function switchTab(tabName) { const contents = document.querySelectorAll('.tab-content'); contents.forEach(content => content.classList.remove('active')); const buttons = document.querySelectorAll('.tab-btn'); buttons.forEach(btn => btn.classList.remove('active')); document.getElementById('content-' + tabName).classList.add('active'); document.getElementById('tab-' + tabName).classList.add('active'); }
-        
-        // Expert Modal Logic
-        function openExpertModal() { document.getElementById('expert-modal').classList.remove('hidden'); setTimeout(() => document.getElementById('expert-modal').classList.add('show'), 10); }
-        function closeExpertModal() { document.getElementById('expert-modal').classList.remove('show'); setTimeout(() => document.getElementById('expert-modal').classList.add('hidden'), 300); }
-        function confirmExpert() { closeExpertModal(); document.getElementById('ingredients-lock').classList.add('hidden'); document.getElementById('ingredients-container').classList.remove('hidden'); document.getElementById('ingredients-container').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-        
         function toggleMobileMenu() { const menu = document.getElementById('mobile-menu'); const icon = document.getElementById('menu-icon'); menu.classList.toggle('open'); if (menu.classList.contains('open')) { icon.classList.remove('fa-bars'); icon.classList.add('fa-times'); } else { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); } }
     </script>
 </body>
