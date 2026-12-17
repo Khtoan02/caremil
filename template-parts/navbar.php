@@ -1,50 +1,20 @@
 <?php
 /**
- * Shared navigation bar for Caremil theme.
+ * Shared navigation bar for Caremil single-page landing.
  */
 
-// Session handled by parent template
-
-// Normalize current path (strip query + trailing slash).
-$current_url = strtok( $_SERVER['REQUEST_URI'], '?' );
-$current_url = rtrim( $current_url, '/' );
-if ( empty( $current_url ) ) {
-	$current_url = '/';
-}
-
-$is_caremil_landing = ( function_exists( 'is_front_page' ) && is_front_page() )
-	|| ( function_exists( 'is_page_template' ) && is_page_template( 'caremil-product.php' ) );
-
-// Build menu set per context.
-if ( $is_caremil_landing ) {
-	$menu_items = array(
-		array( 'url' => '#khoa-hoc', 'label' => 'Khoa Học' ),
-		array( 'url' => '#loi-ich', 'label' => 'Lợi Ích' ),
-		array( 'url' => '#huong-dan', 'label' => 'Cách Dùng' ),
-		array( 'url' => home_url( '/cua-hang' ), 'label' => 'Sản Phẩm' ),
-		array( 'url' => home_url( '/lien-he' ), 'label' => 'Liên Hệ' ),
-	);
-} else {
-	$menu_items = array(
-		array( 'url' => home_url( '/' ), 'label' => 'Trang Chủ' ),
-		array( 'url' => home_url( '/cua-hang' ), 'label' => 'Sản Phẩm' ),
-		array( 'url' => home_url( '/cau-chuyen' ), 'label' => 'Câu Chuyện' ),
-		array( 'url' => home_url( '/lien-he' ), 'label' => 'Liên Hệ' ),
-	);
-}
-
-$nav_outer_class = $is_caremil_landing
-	? 'fixed w-full z-50 transition-all duration-300 py-2 md:py-3 top-1'
-	: 'fixed w-full z-50 top-0 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300 h-20 flex items-center';
-
-$nav_inner_class = $is_caremil_landing
-	? 'bg-white/95 backdrop-blur-md rounded-2xl md:rounded-full shadow-soft px-4 py-2 md:px-6 md:py-3 border border-white flex justify-between items-center'
-	: 'flex justify-between items-center w-full';
+$menu_items = array(
+	array( 'url' => '#khoa-hoc', 'label' => 'Khoa Học' ),
+	array( 'url' => '#loi-ich', 'label' => 'Lợi Ích' ),
+	array( 'url' => '#san-pham', 'label' => 'Sản Phẩm' ),
+	array( 'url' => '#huong-dan', 'label' => 'Cách Dùng' ),
+	array( 'url' => '#order', 'label' => 'Liên Hệ' ),
+);
 ?>
 
-<nav class="<?php echo esc_attr( $nav_outer_class ); ?>" id="navbar">
+<nav class="fixed w-full z-50 transition-all duration-300 py-2 md:py-3 top-1" id="navbar">
 	<div class="container mx-auto px-4 md:px-6">
-		<div class="<?php echo esc_attr( $nav_inner_class ); ?>">
+		<div class="bg-white/95 backdrop-blur-md rounded-2xl md:rounded-full shadow-soft px-4 py-2 md:px-6 md:py-3 border border-white flex justify-between items-center">
 
 			<!-- Logo -->
 			<div class="flex items-center gap-3">
@@ -58,58 +28,32 @@ $nav_inner_class = $is_caremil_landing
 					</div>
 				</a>
 
-				<?php if ( $is_caremil_landing ) : ?>
-					<div class="hidden lg:flex items-center gap-2 pl-4 ml-2 border-l border-gray-100">
-						<span class="text-gray-300">|</span>
-						<a href="https://dawnbridge.vn" target="_blank" rel="noopener" class="text-lg font-display font-black text-brand-navy tracking-tight flex items-center gap-2 hover:underline">
-							<img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Dawnbridge-logo-e1764735620422.png" alt="DawnBridge" class="h-5 w-auto" />
-						</a>
-					</div>
-				<?php endif; ?>
+				<div class="hidden lg:flex items-center gap-2 pl-4 ml-2 border-l border-gray-100">
+					<span class="text-gray-300">|</span>
+					<a href="https://dawnbridge.vn" target="_blank" rel="noopener" class="text-lg font-display font-black text-brand-navy tracking-tight flex items-center gap-2 hover:underline">
+						<img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Dawnbridge-logo-e1764735620422.png" alt="DawnBridge" class="h-5 w-auto" />
+					</a>
+				</div>
 			</div>
 
 			<!-- Desktop Menu -->
 			<div class="hidden md:flex items-center space-x-8 font-bold text-gray-500 text-base font-sans">
 				<?php
 				foreach ( $menu_items as $item ) {
-					$is_anchor  = strpos( $item['url'], '#' ) === 0;
-					$item_path  = $is_anchor ? '' : rtrim( parse_url( $item['url'], PHP_URL_PATH ) ?? '', '/' );
-					$item_path  = empty( $item_path ) ? '/' : $item_path;
-					$is_active  = ! $is_anchor && ( $current_url === $item_path || ( '/' !== $item_path && strpos( $current_url, $item_path ) === 0 ) );
-					$active_css = $is_active ? 'active text-brand-navy' : '';
-
-					echo '<a href="' . esc_url( $item['url'] ) . '" class="nav-link ' . esc_attr( $active_css ) . ' hover:text-brand-blue transition">' . esc_html( $item['label'] ) . '</a>';
+					echo '<a href="' . esc_url( $item['url'] ) . '" class="nav-link hover:text-brand-blue transition">' . esc_html( $item['label'] ) . '</a>';
 				}
 				?>
 			</div>
 
-			<!-- Action Buttons -->
-			<div class="hidden md:flex items-center gap-4">
-				<button class="text-gray-400 hover:text-brand-blue transition" aria-label="Search">
-					<i class="fas fa-search text-lg"></i>
-				</button>
-
-				<a href="<?php echo esc_url( home_url( '/gio-hang' ) ); ?>" class="relative text-gray-400 hover:text-brand-blue transition mr-2" id="header-cart-link">
-					<i class="fas fa-shopping-cart text-lg"></i>
-					<span class="absolute -top-2 -right-2 bg-brand-pink text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center" id="header-cart-count"><?php echo esc_html( caremil_get_cart_count() ); ?></span>
+			<!-- Action Button -->
+			<div class="hidden md:flex items-center gap-3">
+				<a href="https://www.facebook.com/profile.php?id=61582136323865" target="_blank" rel="noopener" class="bg-brand-navy text-white font-bold py-2.5 px-6 rounded-full shadow-md hover:bg-brand-blue hover:shadow-lg transition transform hover:-translate-y-0.5 text-sm flex items-center gap-2">
+					<i class="fas fa-comments"></i> Tư vấn
 				</a>
-
-				<?php
-				$is_logged_in = isset( $_SESSION['pancake_logged_in'] ) && true === $_SESSION['pancake_logged_in'];
-				if ( $is_logged_in ) :
-					?>
-					<a href="<?php echo esc_url( home_url( '/tai-khoan-cua-toi' ) ); ?>" class="bg-brand-navy text-white font-bold py-2.5 px-6 rounded-full shadow-md hover:bg-brand-blue hover:shadow-lg transition transform hover:-translate-y-0.5 text-sm">
-						Tài khoản
-					</a>
-				<?php else : ?>
-					<a href="<?php echo esc_url( home_url( '/dang-nhap' ) ); ?>" class="bg-brand-navy text-white font-bold py-2.5 px-6 rounded-full shadow-md hover:bg-brand-blue hover:shadow-lg transition transform hover:-translate-y-0.5 text-sm">
-						Đăng nhập
-					</a>
-				<?php endif; ?>
 			</div>
 
 			<!-- Mobile Menu Button -->
-			<button onclick="toggleMobileMenu()" class="md:hidden text-brand-navy text-2xl p-2 focus:outline-none transition">
+			<button onclick="toggleMobileMenu()" class="md:hidden text-brand-navy text-2xl p-2 focus:outline-none transition" aria-label="Menu">
 				<i class="fas fa-bars" id="menu-icon"></i>
 			</button>
 		</div>
@@ -120,29 +64,14 @@ $nav_inner_class = $is_caremil_landing
 		<div class="flex flex-col p-4 space-y-2">
 			<?php
 			foreach ( $menu_items as $item ) {
-				$is_anchor = strpos( $item['url'], '#' ) === 0;
-				$item_path = $is_anchor ? '' : rtrim( parse_url( $item['url'], PHP_URL_PATH ) ?? '', '/' );
-				$item_path = empty( $item_path ) ? '/' : $item_path;
-				$is_active = ! $is_anchor && ( $current_url === $item_path || ( '/' !== $item_path && strpos( $current_url, $item_path ) === 0 ) );
-
-				$mobile_class = $is_active
-					? 'py-3 px-4 text-brand-navy bg-brand-soft/50 rounded-xl font-bold'
-					: 'py-3 px-4 hover:bg-gray-50 rounded-xl font-bold text-gray-600';
-
-				echo '<a href="' . esc_url( $item['url'] ) . '" class="' . esc_attr( $mobile_class ) . '">' . esc_html( $item['label'] ) . '</a>';
+				echo '<a href="' . esc_url( $item['url'] ) . '" onclick="toggleMobileMenu()" class="py-3 px-4 hover:bg-gray-50 rounded-xl font-bold text-gray-600">' . esc_html( $item['label'] ) . '</a>';
 			}
 			?>
 
 			<div class="h-px bg-gray-100 my-2"></div>
 
-			<a href="<?php echo esc_url( home_url( '/cua-hang' ) ); ?>" class="py-3 px-4 bg-brand-gold text-brand-navy rounded-xl font-bold text-center shadow-sm">
-				<i class="fas fa-shopping-cart mr-2"></i> Đặt Hàng Ngay
-			</a>
-			<a href="<?php echo esc_url( home_url( '/gio-hang' ) ); ?>" class="py-3 px-4 bg-brand-navy text-white rounded-xl font-bold text-center shadow-sm relative">
-				<i class="fas fa-shopping-bag mr-2"></i> Giỏ Hàng
-				<?php if ( caremil_get_cart_count() > 0 ) : ?>
-					<span class="absolute -top-1 -right-1 bg-brand-pink text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center"><?php echo esc_html( caremil_get_cart_count() ); ?></span>
-				<?php endif; ?>
+			<a href="https://www.facebook.com/profile.php?id=61582136323865" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="py-3 px-4 bg-brand-navy text-white rounded-xl font-bold text-center shadow-sm">
+				<i class="fas fa-comments mr-2"></i> Tư vấn ngay
 			</a>
 		</div>
 	</div>
@@ -166,12 +95,4 @@ $nav_inner_class = $is_caremil_landing
 			icon.classList.add('fa-bars');
 		}
 	}
-
-	document.addEventListener('DOMContentLoaded', function() {
-		const cartCountEl = document.getElementById('header-cart-count');
-		if (cartCountEl) {
-			const count = parseInt(cartCountEl.textContent, 10) || 0;
-			cartCountEl.style.display = count > 0 ? 'flex' : 'none';
-		}
-	});
 </script>

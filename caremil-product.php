@@ -600,7 +600,6 @@
                     </div>
                     <h3 class="text-2xl lg:text-3xl font-display font-black text-brand-navy mb-2">Hộp 800g</h3>
                     <p class="text-gray-500 text-sm lg:text-base mb-6 text-center px-8 max-w-sm">Giải pháp dinh dưỡng kinh tế cho bé sử dụng hàng ngày tại nhà. Bảo quản tốt, dễ dàng pha chế.</p>
-                    <a href="cua-hang" class="bg-white border-2 border-brand-blue text-brand-blue font-bold py-3 px-8 rounded-full shadow-sm hover:bg-brand-blue hover:text-white transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2"><i class="fas fa-cart-plus"></i> Đặt Mua Hộp</a>
                 </div>
 
                 <!-- Product 2: Sachet 36g -->
