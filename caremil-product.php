@@ -286,10 +286,6 @@
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
-                        <button onclick="openTrialModal()" class="bg-brand-pink text-white text-lg font-bold py-4 px-8 rounded-full shadow-lg shadow-pink-200 hover:bg-pink-600 hover:shadow-pink-300 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto group">
-                            <i class="fas fa-gift text-brand-gold group-hover:text-white"></i>
-                            Đăng Ký Dùng Thử
-                        </button>
                         <a href="https://www.facebook.com/profile.php?id=61582136323865" target="_blank" rel="noopener" class="bg-white text-brand-navy border-2 border-brand-gold text-lg font-bold py-4 px-8 rounded-full hover:bg-brand-gold hover:text-white transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto shadow-md group">
                             <i class="fas fa-comments animate-pulse"></i> 
                             Tư vấn
@@ -306,9 +302,6 @@
                 <div class="lg:w-1/2 relative reveal delay-200 text-center w-full max-w-md lg:max-w-full mx-auto">
                     <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[350px] lg:w-[600px] h-[350px] lg:h-[600px] bg-gradient-to-tr from-brand-soft to-white rounded-full filter blur-3xl -z-10 opacity-80"></div>
                     
-                    <!-- Floating Badge -->
-                    <div class="hidden lg:block absolute -top-10 right-0 bg-white p-4 rounded-2xl shadow-lg z-20 animate-float border-2 border-brand-soft"><span class="text-3xl block text-center mb-1">🇲🇾</span> <span class="font-display font-bold text-brand-navy text-sm">No.1 tại Malaysia</span></div>
-                    
                     <div class="relative inline-block">
                         <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png" 
                              onerror="this.src='https://placehold.co/600x600/e0fbfc/1a4f8a?text=CareMIL+Product&font=baloo2'" 
@@ -316,15 +309,10 @@
                              class="w-full h-auto max-h-[350px] lg:max-h-[500px] object-contain drop-shadow-2xl transform hover:scale-105 transition duration-500 relative z-10">
                         
                         <!-- Sachet Image -->
-                        <div onclick="openTrialModal()" class="absolute -bottom-3 lg:bottom-4 -left-4 lg:-left-16 w-40 lg:w-64 transform rotate-6 hover:rotate-0 transition duration-500 z-20 cursor-pointer group">
+                        <div class="absolute -bottom-3 lg:bottom-4 -left-4 lg:-left-16 w-40 lg:w-64 transform rotate-6 hover:rotate-0 transition duration-500 z-20 group">
                             <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Goi-sua.png" 
-                                 alt="Gói dùng thử CareMIL" 
+                                 alt="Gói tiện lợi CareMIL" 
                                  class="w-full drop-shadow-xl group-hover:scale-110 transition">
-                            <!-- Badge: Miễn Phí (Shortened, moved left) -->
-                            <div class="absolute -top-2 -left-4 lg:-top-4 lg:-left-6 bg-brand-pink text-white text-[10px] lg:text-xs font-display font-bold px-2 py-1 lg:px-3 lg:py-1.5 rounded-full shadow-lg animate-wiggle whitespace-nowrap border-2 border-white z-30 flex items-center gap-1">
-                                <i class="fas fa-gift text-brand-gold text-xs lg:text-sm animate-bounce-slow"></i>
-                                <span>Miễn Phí</span>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -624,8 +612,7 @@
                         <div class="absolute top-40 right-16 bg-brand-pink text-white font-bold text-xs px-3 py-1 rounded-full shadow-md animate-wiggle z-20">Tiện Lợi</div>
                     </div>
                     <h3 class="text-2xl lg:text-3xl font-display font-black text-brand-navy mb-2">Gói Tiện Lợi 36g</h3>
-                    <p class="text-gray-500 text-sm lg:text-base mb-6 text-center px-8 max-w-sm">1 gói = 1 lần pha chuẩn (180ml). Hoàn hảo để mang đi học, đi du lịch hoặc cho bé dùng thử.</p>
-                    <button onclick="openTrialModal()" class="bg-brand-pink text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-pink-600 transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2"><i class="fas fa-gift"></i> Đăng Ký Dùng Thử</button>
+                    <p class="text-gray-500 text-sm lg:text-base mb-6 text-center px-8 max-w-sm">1 gói = 1 lần pha chuẩn (180ml). Hoàn hảo để mang đi học, đi du lịch.</p>
                 </div>
 
             </div>
@@ -792,56 +779,6 @@
         </div>
     </div>
 
-    <!-- TRIAL REGISTRATION FORM MODAL (Updated Visual) -->
-    <div id="trial-modal" class="fixed inset-0 z-[110] hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm overflow-y-auto">
-        <div class="bg-white rounded-[30px] shadow-2xl max-w-lg w-full p-6 lg:p-10 relative border-4 border-brand-soft my-8">
-            <button onclick="closeTrialModal()" class="absolute top-4 right-4 text-gray-400 hover:text-brand-navy transition text-2xl"><i class="fas fa-times"></i></button>
-            
-            <h3 class="text-2xl lg:text-3xl font-display font-black text-brand-navy text-center mb-6 border-b-4 border-brand-gold inline-block w-full pb-2">ĐĂNG KÝ NHẬN QUÀ</h3>
-            
-            <form class="space-y-4" data-caremil-trial-form data-caremil-source="modal" data-caremil-close-on-success="true">
-                <div>
-                    <label class="form-label">Họ và tên</label>
-                    <input type="text" name="caremil_name" class="form-input" placeholder="Vui lòng nhập họ và tên" data-caremil-required>
-                    <p class="text-red-500 text-xs mt-1 italic hidden" data-caremil-error="caremil_name">Vui lòng nhập họ và tên.</p>
-                </div>
-                <div>
-                    <label class="form-label">Tỉnh/Thành Phố</label>
-                    <input type="text" name="caremil_city" class="form-input" placeholder="Vui lòng nhập Tỉnh/Thành phố bạn đang ở" data-caremil-required>
-                    <p class="text-red-500 text-xs mt-1 italic hidden" data-caremil-error="caremil_city">Vui lòng nhập Tỉnh/Thành phố.</p>
-                </div>
-                <div>
-                    <label class="form-label">Địa chỉ</label>
-                    <input type="text" name="caremil_address" class="form-input" placeholder="Số nhà, tên đường, phường" data-caremil-required>
-                    <p class="text-red-500 text-xs mt-1 italic hidden" data-caremil-error="caremil_address">Vui lòng nhập địa chỉ.</p>
-                </div>
-                <div>
-                    <label class="form-label">Số điện thoại</label>
-                    <input type="tel" name="caremil_phone" class="form-input" placeholder="Nhập số điện thoại" required data-caremil-required>
-                    <p class="text-red-500 text-xs mt-1 italic hidden" data-caremil-error="caremil_phone">Vui lòng nhập số điện thoại.</p>
-                </div>
-
-                <div class="space-y-2 mt-4 bg-blue-50 p-4 rounded-xl border border-blue-100">
-                    <label class="flex items-start gap-2 cursor-pointer">
-                        <input type="checkbox" name="caremil_terms" class="mt-1 w-4 h-4 accent-brand-gold">
-                        <span class="text-brand-navy text-xs lg:text-sm font-medium">Tôi đồng ý với <u class="hover:text-brand-blue">Thể lệ và Điều khoản chương trình</u></span>
-                    </label>
-                    <label class="flex items-start gap-2 cursor-pointer">
-                        <input type="checkbox" name="caremil_privacy" class="mt-1 w-4 h-4 accent-brand-gold">
-                        <span class="text-brand-navy text-xs lg:text-sm font-medium">Tôi đã đọc và đồng ý với <u class="hover:text-brand-blue">mẫu chấp thuận</u> của DawnBridge</u></span>
-                    </label>
-                </div>
-
-                <div class="pt-4 space-y-2">
-                    <button type="submit" data-caremil-submit class="w-full py-3.5 rounded-xl gold-gradient-btn text-lg shadow-lg transform hover:scale-[1.02] transition duration-300 flex items-center justify-center gap-2">
-                        <i class="fas fa-paper-plane"></i> ĐĂNG KÝ NGAY
-                    </button>
-                    <p class="text-sm font-medium text-center text-emerald-600 hidden" data-caremil-feedback></p>
-                </div>
-            </form>
-        </div>
-    </div>
-
     <!-- Scripts -->
     <script>
         function reveal() { var reveals = document.querySelectorAll(".reveal"); for (var i = 0; i < reveals.length; i++) { var windowHeight = window.innerHeight; var elementTop = reveals[i].getBoundingClientRect().top; var elementVisible = 50; if (elementTop < windowHeight - elementVisible) { reveals[i].classList.add("active"); } } }
@@ -853,10 +790,6 @@
         function closeExpertModal() { document.getElementById('expert-modal').classList.remove('show'); setTimeout(() => document.getElementById('expert-modal').classList.add('hidden'), 300); }
         function confirmExpert() { closeExpertModal(); document.getElementById('ingredients-lock').classList.add('hidden'); document.getElementById('ingredients-container').classList.remove('hidden'); document.getElementById('ingredients-container').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
         
-        // Trial Form Modal Logic
-        function openTrialModal() { document.getElementById('trial-modal').classList.remove('hidden'); setTimeout(() => document.getElementById('trial-modal').classList.add('flex'), 10); }
-        function closeTrialModal() { document.getElementById('trial-modal').classList.remove('flex'); setTimeout(() => document.getElementById('trial-modal').classList.add('hidden'), 10); }
-
         function toggleMobileMenu() { const menu = document.getElementById('mobile-menu'); const icon = document.getElementById('menu-icon'); menu.classList.toggle('open'); if (menu.classList.contains('open')) { icon.classList.remove('fa-bars'); icon.classList.add('fa-times'); } else { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); } }
     </script>
 </body>
