@@ -444,24 +444,6 @@
         </div>
     </section>
 
-    <!-- 5. BENEFITS (Outcomes) -->
-    <section id="loi-ich" class="py-12 lg:py-20 bg-white relative">
-        <div class="container mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-16 reveal">
-                <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-4">Hỗ Trợ Toàn Diện Cho Bé</h2>
-                <p class="text-sm lg:text-lg text-gray-500">Công thức dinh dưỡng được thiết kế chuyên biệt để hỗ trợ cải thiện các vấn đề thường gặp.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 hover:shadow-lg transition duration-300 reveal delay-100"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-brand-blue shadow-sm">🧠</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Hành Vi & Ngôn Ngữ</h3><p class="text-sm text-gray-600">Hỗ trợ cải thiện hành vi, nhận thức và phát triển ngôn ngữ (Speech Development) nhờ kết nối Não-Ruột khỏe mạnh.</p></div>
-                <div class="bg-pink-50 rounded-3xl p-6 border border-pink-100 hover:shadow-lg transition duration-300 reveal delay-200"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-brand-pink shadow-sm">😌</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Giảm Lo Âu & Cảm Xúc</h3><p class="text-sm text-gray-600">Giúp trẻ giảm căng thẳng, lo âu (Reduce Anxiety) và ổn định cảm xúc hơn.</p></div>
-                <div class="bg-yellow-50 rounded-3xl p-6 border border-yellow-100 hover:shadow-lg transition duration-300 reveal delay-300"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-brand-gold shadow-sm">⚙️</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Cải Thiện Giác Quan</h3><p class="text-sm text-gray-600">Hỗ trợ các vấn đề về rối loạn điều hòa giác quan (Sensory Issues) thường gặp ở trẻ nhạy cảm.</p></div>
-                <div class="bg-green-50 rounded-3xl p-6 border border-green-100 hover:shadow-lg transition duration-300 reveal delay-400"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-green-500 shadow-sm">🏀</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Kỹ Năng Vận Động</h3><p class="text-sm text-gray-600">Cung cấp năng lượng và dưỡng chất để cải thiện kỹ năng vận động (Motor Skills) và thể chất.</p></div>
-                <div class="bg-purple-50 rounded-3xl p-6 border border-purple-100 hover:shadow-lg transition duration-300 reveal delay-500"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-purple-500 shadow-sm">🍽️</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Kích Thích Ăn Ngon</h3><p class="text-sm text-gray-600">Tăng cảm giác thèm ăn (Boost Appetite) tự nhiên nhờ Lysine và Kẽm.</p></div>
-                <div class="bg-brand-cream rounded-3xl p-6 border border-orange-100 hover:shadow-lg transition duration-300 reveal delay-600"><div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-3xl mb-4 text-orange-500 shadow-sm">🛡️</div><h3 class="text-xl font-display font-bold text-brand-navy mb-2">Miễn Dịch Tự Nhiên</h3><p class="text-sm text-gray-600">Tăng cường hệ miễn dịch (Strengthen Immune System) với 24 Vitamin & Khoáng chất.</p></div>
-            </div>
-        </div>
-    </section>
-
     <!-- 6. EXPERT TEAM -->
     <section id="chuyen-gia" class="py-12 lg:py-20 bg-brand-navy relative overflow-hidden text-white">
         <div class="container mx-auto px-6 relative z-10">

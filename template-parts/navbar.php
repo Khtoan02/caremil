@@ -5,7 +5,6 @@
 
 $menu_items = array(
 	array( 'url' => '#khoa-hoc', 'label' => 'Khoa Học' ),
-	array( 'url' => '#loi-ich', 'label' => 'Lợi Ích' ),
 	array( 'url' => '#san-pham', 'label' => 'Sản Phẩm' ),
 	array( 'url' => '#huong-dan', 'label' => 'Cách Dùng' ),
 	array( 'url' => '#order', 'label' => 'Liên Hệ' ),
