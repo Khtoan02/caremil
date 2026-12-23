@@ -588,23 +588,21 @@
     <section id="detail-formula" class="py-16 lg:py-24 bg-gradient-to-b from-white to-blue-50/60 relative overflow-hidden">
         <div class="container mx-auto px-4 lg:px-6 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start max-w-6xl mx-auto">
-                <!-- Left Visual: Canister & Seals -->
-                <div class="lg:col-span-5 reveal">
-                    <div class="relative bg-gradient-to-br from-blue-50 via-white to-brand-soft rounded-[36px] p-6 lg:p-10 border border-blue-100 shadow-soft text-center">
-                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/caremil-canister.png"
-                             alt="Lon sữa thực vật Dawn Bridge CareMIL 800g vị Vanilla"
-                             class="w-60 lg:w-72 mx-auto drop-shadow-2xl transform hover:scale-105 transition duration-500">
-                        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2.5 mt-6">
-                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-navy">23</strong><span class="text-xs text-gray-500 font-semibold">Vi chất</span></div>
-                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-blue">High</strong><span class="text-xs text-gray-500 font-semibold">Protein</span></div>
-                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-teal-600">MCT</strong><span class="text-xs text-gray-500 font-semibold">Từ dừa</span></div>
-                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-metal">800g</strong><span class="text-xs text-gray-500 font-semibold">22 khẩu phần</span></div>
+                <!-- Left Visual: Real Canister & Sachet (matching Hero) -->
+                <div class="lg:col-span-5 relative reveal text-center w-full max-w-md lg:max-w-full mx-auto pt-4 lg:pt-8">
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[300px] lg:w-[440px] h-[300px] lg:h-[440px] bg-gradient-to-tr from-brand-soft to-white rounded-full filter blur-3xl -z-10 opacity-80"></div>
+                    <div class="relative inline-block">
+                        <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png"
+                             onerror="this.src='https://placehold.co/600x600/e0fbfc/1a4f8a?text=CareMIL+Product&font=baloo2'"
+                             alt="Hộp sữa CareMIL - Plant Based"
+                             class="w-full h-auto max-h-[340px] lg:max-h-[460px] object-contain drop-shadow-2xl transform hover:scale-105 transition duration-500 relative z-10">
+
+                        <!-- Sachet Image -->
+                        <div class="absolute -bottom-3 lg:bottom-4 -left-4 lg:-left-12 w-36 lg:w-52 transform rotate-6 hover:rotate-0 transition duration-500 z-20 group">
+                            <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Goi-sua.png"
+                                 alt="Gói tiện lợi CareMIL"
+                                 class="w-full drop-shadow-xl group-hover:scale-110 transition">
                         </div>
-                    </div>
-                    <div class="flex flex-wrap justify-center gap-2 mt-4">
-                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">GMP Certified</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">Made in Malaysia</span>
-                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">Fibregum™ Nexira</span>
                     </div>
                 </div>
 
