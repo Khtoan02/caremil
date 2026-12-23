@@ -701,47 +701,41 @@
 
                         <!-- Tab 3: Declaration & Label (3 Uploaded Images) -->
                         <div id="formula-panel-declaration" class="formula-panel p-5 lg:p-7 hidden">
-                            <p class="text-xs lg:text-sm text-gray-600 mb-4">
-                                Hồ sơ pháp lý &amp; mẫu nhãn lưu hành chính thức của <strong>Thực phẩm bổ sung Bột dinh dưỡng CareMIL</strong> (Nhấn vào từng ảnh để phóng to):
-                            </p>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                                 <button type="button"
-                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        class="doc-img-trigger group bg-slate-50 rounded-2xl p-2 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
                                         data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-1.jpg"
-                                        data-doc-title="Bản Tự Công Bố Sản Phẩm (Số 01/NPF/2026) — Trang 1">
-                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        data-doc-title="Bản Tự Công Bố Sản Phẩm — Trang 1"
+                                        aria-label="Xem Bản tự công bố trang 1">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white">
                                         <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-1.jpg"
                                              alt="Bản tự công bố sản phẩm CareMIL trang 1"
                                              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
                                     </div>
-                                    <strong class="block text-xs font-bold text-brand-navy">Bản tự công bố — Trang 1</strong>
-                                    <small class="text-[11px] text-gray-500">Số: 01/NPF/2026 · Thành phần</small>
                                 </button>
 
                                 <button type="button"
-                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        class="doc-img-trigger group bg-slate-50 rounded-2xl p-2 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
                                         data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-2.jpg"
-                                        data-doc-title="Bản Tự Công Bố Sản Phẩm (Số 01/NPF/2026) — Trang 2">
-                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        data-doc-title="Bản Tự Công Bố Sản Phẩm — Trang 2"
+                                        aria-label="Xem Bản tự công bố trang 2">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white">
                                         <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-2.jpg"
                                              alt="Bản tự công bố sản phẩm CareMIL trang 2"
                                              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
                                     </div>
-                                    <strong class="block text-xs font-bold text-brand-navy">Bản tự công bố — Trang 2</strong>
-                                    <small class="text-[11px] text-gray-500">Quy chuẩn ATTP &amp; Xác nhận</small>
                                 </button>
 
                                 <button type="button"
-                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        class="doc-img-trigger group bg-slate-50 rounded-2xl p-2 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
                                         data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/nhan-san-pham-caremil.jpg"
-                                        data-doc-title="Mẫu Nhãn Sản Phẩm CareMIL 800g">
-                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        data-doc-title="Mẫu Nhãn Sản Phẩm CareMIL 800g"
+                                        aria-label="Xem Mẫu nhãn sản phẩm CareMIL">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white">
                                         <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/nhan-san-pham-caremil.jpg"
                                              alt="Mẫu nhãn sản phẩm CareMIL 800g"
                                              class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
                                     </div>
-                                    <strong class="block text-xs font-bold text-brand-navy">Mẫu nhãn sản phẩm 800g</strong>
-                                    <small class="text-[11px] text-gray-500">Mã vạch: 9 555730 902427</small>
                                 </button>
                             </div>
                         </div>
