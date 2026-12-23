@@ -321,30 +321,115 @@
         <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none"><svg class="relative block w-[calc(100%+1.3px)] h-[60px] lg:h-[120px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#ffffff"></path></svg></div>
     </header>
 
+    <!-- 2.5. BRAND STORY + QUICK PILLAR SHELF -->
+    <section id="cau-chuyen" class="py-16 lg:py-24 bg-gradient-to-b from-white via-brand-cream/60 to-white relative overflow-hidden">
+        <div class="container mx-auto px-4 lg:px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <!-- Story Image (Left) -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative">
+                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/story-caremil.webp"
+                             alt="CareMIL - Dinh dưỡng thực vật dịu nhẹ từ thiên nhiên"
+                             class="w-full h-auto object-contain transform hover:scale-105 transition duration-700">
+                    </div>
+                </div>
+
+                <!-- Story Copy (Right) -->
+                <div class="lg:col-span-7 space-y-5 reveal delay-200">
+                    <span class="inline-block py-1 px-4 rounded-full bg-brand-gold/20 text-brand-navy font-bold text-xs lg:text-sm tracking-wider uppercase border border-brand-gold/30">
+                        Câu Chuyện CareMIL
+                    </span>
+                    <h2 class="text-2xl md:text-4xl lg:text-5xl font-display font-black text-brand-navy leading-tight">
+                        Dinh dưỡng công thức thực vật <br>
+                        <span class="text-brand-blue">Trọn vẹn &amp; dịu nhẹ từ thiên nhiên</span>
+                    </h2>
+                    <div class="space-y-4 text-gray-600 text-sm md:text-base lg:text-lg leading-relaxed">
+                        <p>
+                            Với nhiều trẻ nhỏ có hệ tiêu hóa nhạy cảm hoặc cần chế độ ăn hạn chế đạm sữa động vật (<strong>Casein</strong>), đường sữa (<strong>Lactose</strong>) hay <strong>Gluten</strong>, mỗi ly sữa hàng ngày đôi khi lại trở thành nỗi băn khoăn của ba mẹ.
+                        </p>
+                        <p>
+                            <strong>Dawn Bridge® CareMIL</strong> được phát triển như một giải pháp thay thế tinh tế từ nền <strong>đạm đậu Hà Lan phân lập (Pea Protein Isolate)</strong> và <strong>gạo nảy mầm (Germinated Rice)</strong> — cung cấp năng lượng sạch, vị Vanilla thơm nhẹ, <strong>không đường tinh luyện bổ sung</strong> và <strong>không chứa đậu nành</strong>.
+                        </p>
+                        <p>
+                            Bổ sung thêm hệ chất xơ hòa tan kép (<strong>FOS, Fibregum™ từ Nexira – Pháp &amp; chất xơ sắn</strong>), 2 chủng lợi khuẩn <strong>Lactobacillus acidophilus NCFM &amp; Bifidobacterium lactis Bi-07</strong> cùng <strong>23 vitamin &amp; khoáng chất</strong> thiết yếu, CareMIL đồng hành cùng hành trình tiêu hóa êm dịu và phát triển toàn diện mỗi ngày.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 3. SCIENTIFIC: GUT-BRAIN & LEAKY GUT -->
     <section id="khoa-hoc" class="py-16 lg:py-24 bg-white relative overflow-hidden">
         <div class="container mx-auto px-4 lg:px-6">
-            <div class="max-w-4xl mx-auto text-center mb-12 lg:mb-16 reveal">
-                <span class="inline-block py-1 px-3 rounded-full bg-brand-blue/10 text-brand-blue font-bold text-sm mb-4">KIẾN THỨC KHOA HỌC</span>
-                <h2 class="text-2xl md:text-4xl lg:text-5xl font-display font-black text-brand-navy mb-8 leading-tight">
-                    Tại sao nên chọn thức uống <br>
-                    <span class="text-brand-pink">Không Gluten</span> & <span class="text-brand-blue">Không Casein</span>?
-                </h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-                    <div class="bg-red-50 p-6 rounded-2xl border border-red-100 relative group hover:shadow-md transition">
-                        <div class="absolute -top-4 -left-4 w-10 h-10 bg-red-500 rounded-full flex items-center justify-center text-white font-bold shadow-md">1</div>
-                        <h4 class="font-bold text-brand-navy text-lg mb-2">Vấn Đề Tiêu Hóa</h4>
-                        <p class="text-sm text-gray-700">Vấn đề tiêu hóa với <strong>Casein</strong> (protein trong sữa) và <strong>Gluten</strong> (protein trong lúa mì).</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mb-14 lg:mb-20">
+                <!-- Left: Content from 8099 -->
+                <div class="lg:col-span-7 space-y-6 reveal">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-block py-1 px-3 rounded-full bg-teal-600 text-white font-bold text-xs tracking-wider uppercase">Hệ Tiêu Hóa Êm Dịu</span>
+                        <span class="inline-block py-1 px-3 rounded-full bg-brand-blue/15 text-brand-navy font-bold text-xs tracking-wider uppercase">Kết Nối Ruột – Não</span>
                     </div>
-                    <div class="bg-orange-50 p-6 rounded-2xl border border-orange-100 relative group hover:shadow-md transition">
-                        <div class="absolute -top-4 -left-4 w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold shadow-md">2</div>
-                        <h4 class="font-bold text-brand-navy text-lg mb-2">Gây Viêm & Rò Rỉ</h4>
-                        <p class="text-sm text-gray-700">Gây viêm nhiễm đường ruột, dẫn đến hội chứng <strong>Rò rỉ ruột (Leaky Gut)</strong>.</p>
+                    <h2 class="text-2xl md:text-4xl lg:text-5xl font-display font-black text-brand-navy leading-tight">
+                        Tại sao chọn công thức <br>
+                        <span class="text-brand-pink">không chứa Gluten</span> &amp; <span class="text-brand-blue">Casein</span>?
+                    </h2>
+                    <p class="text-sm md:text-base lg:text-lg text-gray-600 leading-relaxed">
+                        Một số trẻ nhạy cảm với <strong>Casein</strong> (protein trong sữa động vật) và <strong>Gluten</strong> (protein trong lúa mì, lúa mạch) dễ gặp khó chịu đường ruột như đầy bụng, rối loạn tiêu hóa — từ đó ảnh hưởng đến sự thoải mái và tâm trạng hằng ngày.
+                    </p>
+
+                    <!-- 2-Column Comparison Card -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-red-50/80 border border-red-200/80 rounded-2xl p-5">
+                            <h3 class="font-display font-bold text-brand-navy text-base mb-3">Đạm động vật / Gluten (với trẻ nhạy cảm)</h3>
+                            <ul class="space-y-2 text-sm text-gray-700 list-disc pl-4">
+                                <li>Có thể gây đầy bụng, khó chịu tiêu hóa</li>
+                                <li>Phản ứng bất dung nạp Casein / Lactose</li>
+                                <li>Nguy cơ kích ứng niêm mạc đường ruột</li>
+                                <li>Gián tiếp ảnh hưởng ăn ngon &amp; cảm xúc</li>
+                            </ul>
+                        </div>
+                        <div class="bg-teal-50/80 border border-teal-200/80 rounded-2xl p-5">
+                            <h3 class="font-display font-bold text-brand-navy text-base mb-3">Giải pháp thực vật CareMIL</h3>
+                            <ul class="space-y-2 text-sm text-gray-700 list-disc pl-4">
+                                <li>Đạm đậu Hà Lan &amp; gạo nảy mầm dễ dung nạp</li>
+                                <li>0% Gluten · 0% Casein · 0% Lactose · 0% Đậu nành</li>
+                                <li>Hệ chất xơ kép FOS + Fibregum™ nuôi lợi khuẩn</li>
+                                <li>NCFM, Bi-07 &amp; L-glutamine hỗ trợ hàng rào ruột</li>
+                            </ul>
+                        </div>
                     </div>
-                    <div class="bg-purple-50 p-6 rounded-2xl border border-purple-100 relative group hover:shadow-md transition">
-                        <div class="absolute -top-4 -left-4 w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold shadow-md">3</div>
-                        <h4 class="font-bold text-brand-navy text-lg mb-2">Rối Loạn Hành Vi</h4>
-                        <p class="text-sm text-gray-700">Rò rỉ ruột khiến trẻ có hành vi mất kiểm soát do mối liên kết <strong>Não - Ruột</strong>.</p>
+
+                    <!-- 4 Benefit Mini Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-3.5 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-brand-blue/15 text-brand-navy font-bold text-xs flex items-center justify-center flex-shrink-0">01</span>
+                            <span class="text-xs md:text-sm text-gray-700 font-medium">Hỗ trợ giảm đầy bụng, khó tiêu và rối loạn tiêu hóa thông thường</span>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-3.5 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-brand-blue/15 text-brand-navy font-bold text-xs flex items-center justify-center flex-shrink-0">02</span>
+                            <span class="text-xs md:text-sm text-gray-700 font-medium">Bổ sung lợi khuẩn &amp; prebiotic, góp phần cân bằng hệ vi sinh ruột</span>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-3.5 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-brand-blue/15 text-brand-navy font-bold text-xs flex items-center justify-center flex-shrink-0">03</span>
+                            <span class="text-xs md:text-sm text-gray-700 font-medium">Cung cấp L-glutamine nuôi dưỡng tế bào niêm mạc ruột khỏe mạnh</span>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-3.5 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-brand-blue/15 text-brand-navy font-bold text-xs flex items-center justify-center flex-shrink-0">04</span>
+                            <span class="text-xs md:text-sm text-gray-700 font-medium">Đồng hành chăm sóc sức khỏe thể chất, ăn ngon và năng lượng bền</span>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-gray-400 italic leading-relaxed">
+                        * CareMIL là thực phẩm dinh dưỡng bổ sung, không phải thuốc và không thay thế chẩn đoán hay điều trị y khoa đối với các bệnh lý tiêu hóa hoặc rối loạn phát triển thần kinh.
+                    </p>
+                </div>
+
+                <!-- Right: Downloaded Image -->
+                <div class="lg:col-span-5 reveal delay-200">
+                    <div class="relative flex items-center justify-center">
+                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/gut-brain-caremil.png"
+                             alt="Minh họa hệ tiêu hóa khỏe mạnh và trục ruột – não hài hòa ở trẻ nhỏ"
+                             class="w-full h-auto object-contain transform hover:scale-105 transition duration-700">
                     </div>
                 </div>
             </div>
@@ -352,10 +437,10 @@
                 <div class="p-4 lg:p-8 text-center bg-white border-b border-slate-100 relative z-10 flex flex-col md:flex-row justify-between items-center gap-4">
                     <div class="text-center md:text-left w-full">
                         <h3 class="text-xl md:text-2xl font-display font-bold text-brand-navy flex items-center gap-2 md:justify-start justify-center">
-                            <i class="fas fa-microscope text-brand-blue"></i> Mô Phỏng Cơ Chế
+                            <i class="fas fa-microscope text-brand-blue"></i> Mô Phỏng Hàng Rào Niêm Mạc Ruột
                         </h3>
                         <p class="text-sm text-gray-600 mt-2 mb-1 w-full md:text-left text-center">
-                            Ấn vào nút <strong class="text-brand-pink">Rò Rỉ Ruột</strong> để xem mô phỏng khi hàng rào ruột bị tổn thương.
+                            Minh họa trực quan cách hàng rào niêm mạc ruột bảo vệ cơ thể trước Gluten / Casein. Ấn vào nút <strong class="text-brand-pink">Rò Rỉ Ruột</strong> để xem sự khác biệt.
                         </p>
                     </div>
                     <div class="inline-flex bg-slate-100 p-1 rounded-full shadow-inner gap-1">
@@ -392,13 +477,13 @@
             </div>
             <div class="max-w-6xl mx-auto reveal delay-200">
                 <h3 id="impact-title" class="text-center text-xl md:text-3xl font-display font-bold text-brand-navy mb-8 transition-all duration-500">
-                    <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-green-200"><i class="fas fa-smile"></i> Tích Cực</span> Khi Đường Ruột Được Chữa Lành
+                    <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-green-200"><i class="fas fa-smile"></i> Tích Cực</span> Khi Hệ Tiêu Hóa Khỏe Mạnh &amp; Êm Dịu
                 </h3>
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4" id="impact-grid"></div>
             </div>
         </div>
         <script>
-            const impactData = { normal: { titleHTML: '<span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-green-200"><i class="fas fa-smile"></i> Tích Cực</span> Khi Đường Ruột Được Chữa Lành', cards: [ { icon: '😌', title: 'Cảm Xúc Ổn Định', desc: 'Con vui vẻ, giảm cáu gắt, ít các cơn bùng nổ (tantrums) vô cớ.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '👀', title: 'Tăng Tương Tác', desc: 'Cải thiện giao tiếp mắt (eye contact), chủ động tương tác hơn.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '🛌', title: 'Ngủ Ngon Giấc', desc: 'Dễ đi vào giấc ngủ, ngủ sâu, ít thức giấc giữa đêm.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '🧠', title: 'Tăng Tập Trung', desc: 'Giảm "sương mù não", con tỉnh táo và học hỏi tốt hơn.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '😋', title: 'Tiêu Hóa Khỏe', desc: 'Hết táo bón hoặc tiêu chảy, con chịu ăn đa dạng hơn.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' } ] }, leaky: { titleHTML: '<span class="bg-red-100 text-red-600 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-red-200"><i class="fas fa-exclamation-triangle"></i> Cảnh Báo</span> Tác Động Của Rò Rỉ Ruột & Gluten/Casein', cards: [ { icon: '😫', title: 'Rối Loạn Hành Vi', desc: 'Tăng động, giảm chú ý (ADHD), hành vi rập khuôn, tự kích thích.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '🔊', title: 'Rối Loạn Giác Quan', desc: 'Quá nhạy cảm với âm thanh, ánh sáng hoặc xúc giác.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '😶', title: 'Chậm Ngôn Ngữ', desc: 'Ảnh hưởng đến vùng ngôn ngữ, trẻ chậm nói hoặc lười giao tiếp.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '😵‍💫', title: 'Sương Mù Não', desc: 'Trẻ lơ đễnh, thiếu tỉnh táo, khó tiếp thu thông tin mới.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '🤢', title: 'Vấn Đề Tiêu Hóa', desc: 'Đau bụng, đầy hơi, táo bón mãn tính hoặc nôn trớ.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' } ] } };
+            const impactData = { normal: { titleHTML: '<span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-green-200"><i class="fas fa-smile"></i> Tích Cực</span> Khi Hệ Tiêu Hóa Khỏe Mạnh &amp; Êm Dịu', cards: [ { icon: '😌', title: 'Cảm Xúc Thoải Mái', desc: 'Bé vui vẻ, dễ chịu hơn và ít cáu gắt trong sinh hoạt hằng ngày.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '👀', title: 'Tương Tác Tích Cực', desc: 'Tinh thần cởi mở, chủ động giao tiếp và vui chơi cùng ba mẹ.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '🛌', title: 'Ngủ Ngon Giấc', desc: 'Cơ thể dễ chịu giúp bé dễ vào giấc và ngủ sâu giấc hơn.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '🧠', title: 'Tỉnh Táo &amp; Tiếp Thu', desc: 'Năng lượng ổn định giúp bé tập trung và học hỏi mỗi ngày.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' }, { icon: '😋', title: 'Tiêu Hóa Nhẹ Nhàng', desc: 'Bụng êm, hấp thu dưỡng chất tốt và ăn uống ngon miệng hơn.', colorClass: 'border-green-400', iconBg: 'bg-green-50', iconColor: 'text-green-500' } ] }, leaky: { titleHTML: '<span class="bg-red-100 text-red-600 px-4 py-1 rounded-full text-sm font-bold uppercase mr-2 align-middle border border-red-200"><i class="fas fa-exclamation-triangle"></i> Lưu Ý</span> Khi Hàng Rào Ruột Nhạy Cảm Với Gluten / Casein', cards: [ { icon: '😫', title: 'Khó Chịu Tâm Trạng', desc: 'Cơ thể bức bối dễ khiến bé cáu gắt, khó giữ bình tĩnh.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '🔊', title: 'Nhạy Cảm Giác Quan', desc: 'Dễ bị quá tải trước âm thanh, ánh sáng hoặc môi trường xung quanh.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '😶', title: 'Giảm Hứng Thú Giao Tiếp', desc: 'Khi bụng không êm, bé thường ít muốn trò chuyện hay tương tác.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '😵‍💫', title: 'Kém Tập Trung', desc: 'Mệt mỏi tiêu hóa gián tiếp làm giảm sự tỉnh táo và khả năng tiếp thu.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' }, { icon: '🤢', title: 'Đầy Bụng &amp; Khó Tiêu', desc: 'Dễ gặp tình trạng chướng bụng, khó tiêu hoặc đi ngoài thất thường.', colorClass: 'border-red-400', iconBg: 'bg-red-50', iconColor: 'text-red-500' } ] } };
             const gutState = { mode: 'normal' };
             const particleTypes = [ { type: 'gluten', color: 'text-yellow-600 bg-yellow-100 border-yellow-300', icon: '<i class="fas fa-bread-slice"></i>' }, { type: 'toxin', color: 'text-green-700 bg-green-100 border-green-300', icon: '<i class="fas fa-biohazard"></i>' }, { type: 'microbe', color: 'text-purple-700 bg-purple-100 border-purple-300', icon: '<i class="fas fa-bug"></i>' } ];
             function initGutSimulation() {
