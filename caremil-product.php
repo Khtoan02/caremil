@@ -529,47 +529,223 @@
         </div>
     </section>
 
-    <!-- 6. EXPERT TEAM -->
-    <section id="chuyen-gia" class="py-12 lg:py-20 bg-brand-navy relative overflow-hidden text-white">
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="flex flex-col lg:flex-row items-center gap-10">
-                <div class="lg:w-1/3">
-                    <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png" class="w-48 lg:w-64 mx-auto drop-shadow-2xl opacity-90 grayscale-[30%] hover:grayscale-0 transition duration-500" alt="CareMIL Expert">
+    <!-- 7. CÔNG BỐ THÀNH PHẦN DINH DƯỠNG CAREMIL -->
+    <section id="thanh-phan" class="py-16 lg:py-24 bg-gradient-to-b from-brand-soft/60 via-blue-50/50 to-white relative overflow-hidden">
+        <div class="container mx-auto px-4 lg:px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12 reveal">
+                <span class="inline-block py-1 px-4 rounded-full bg-white text-brand-blue font-bold text-xs lg:text-sm tracking-wider uppercase border border-brand-blue/20 mb-3">
+                    Công Bố Thành Phần Dinh Dưỡng
+                </span>
+                <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-4">
+                    CÔNG BỐ THÀNH PHẦN DINH DƯỠNG CareMIL
+                </h2>
+                <p class="text-sm lg:text-lg text-gray-600">
+                    Lọc theo nhóm chất và chạm vào từng dưỡng chất để xem hàm lượng trên <strong>100g bột</strong> và mỗi <strong>khẩu phần 36g</strong>.
+                </p>
+
+                <!-- Filter Bar -->
+                <div class="flex flex-wrap justify-center gap-2 lg:gap-3 mt-7" role="group" aria-label="Lọc nhóm dưỡng chất">
+                    <button type="button" class="nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-brand-navy text-white shadow-md" data-filter="all">Tất cả (27)</button>
+                    <button type="button" class="nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-white text-brand-navy border border-blue-100 hover:bg-blue-50" data-filter="core">Nền &amp; Lợi khuẩn</button>
+                    <button type="button" class="nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-white text-brand-navy border border-blue-100 hover:bg-blue-50" data-filter="vitamin">13 Vitamin</button>
+                    <button type="button" class="nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-white text-brand-navy border border-blue-100 hover:bg-blue-50" data-filter="mineral">10 Khoáng chất</button>
+                    <button type="button" class="nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-white text-brand-navy border border-blue-100 hover:bg-blue-50" data-filter="amino">Acid amin &amp; Choline</button>
                 </div>
-                <div class="lg:w-2/3 text-center lg:text-left">
-                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-display font-bold mb-4 text-brand-gold">Nghiên Cứu Bởi Đội Ngũ Chuyên Gia</h2>
-                    <p class="text-blue-100 text-sm lg:text-lg mb-6 leading-relaxed">
-                        CareMIL được xây dựng công thức đặc biệt bởi đội ngũ <strong>Bác sĩ, Chuyên gia Dinh dưỡng Lâm sàng & Chuyên viên tư vấn</strong>. Sản phẩm chuyên biệt hỗ trợ quản lý chế độ ăn cho trẻ có nhu cầu đặc biệt.
-                    </p>
-                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-                        <div class="bg-white/10 p-4 rounded-xl border border-white/20 backdrop-blur-sm"><i class="fas fa-user-md text-2xl mb-2 text-brand-gold"></i><p class="font-bold text-sm">Bác Sĩ</p></div>
-                        <div class="bg-white/10 p-4 rounded-xl border border-white/20 backdrop-blur-sm"><i class="fas fa-flask text-2xl mb-2 text-brand-gold"></i><p class="font-bold text-sm">Dinh Dưỡng Lâm Sàng</p></div>
-                        <div class="bg-white/10 p-4 rounded-xl border border-white/20 backdrop-blur-sm"><i class="fas fa-clipboard-check text-2xl mb-2 text-brand-gold"></i><p class="font-bold text-sm">Chuyên Viên Tư Vấn</p></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-6xl mx-auto">
+                <!-- Left: Interactive Nutrient Bubble Cloud -->
+                <div class="lg:col-span-7 bg-white/80 backdrop-blur-sm rounded-3xl p-5 lg:p-7 border border-blue-100 shadow-soft">
+                    <div id="caremilBubbleCloud" class="flex flex-wrap gap-2.5 lg:gap-3" aria-label="Danh sách các dưỡng chất CareMIL"></div>
+                </div>
+
+                <!-- Right: Nutrient Detail Inspector -->
+                <aside class="lg:col-span-5 bg-white rounded-3xl p-6 lg:p-8 border-2 border-brand-blue/20 shadow-xl lg:sticky lg:top-28" id="caremilBubbleInspector" aria-live="polite">
+                    <span id="cbiCat" class="inline-block px-3 py-1 rounded-full bg-brand-blue/10 text-brand-blue font-bold text-xs uppercase tracking-wider mb-3">Khoáng chất</span>
+                    <h3 id="cbiName" class="text-2xl lg:text-3xl font-display font-black text-brand-navy mb-5">Canxi</h3>
+                    <div class="grid grid-cols-2 gap-3 mb-5">
+                        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                            <small class="block text-[11px] font-bold text-gray-400 uppercase tracking-wide mb-1">Mỗi 100g bột</small>
+                            <strong id="cbi100g" class="text-lg lg:text-xl font-display font-black text-brand-navy">535.7 mg</strong>
+                        </div>
+                        <div class="bg-blue-50 rounded-2xl p-4 border border-brand-blue/20">
+                            <small class="block text-[11px] font-bold text-brand-blue uppercase tracking-wide mb-1">Mỗi 36g / ly</small>
+                            <strong id="cbi36g" class="text-lg lg:text-xl font-display font-black text-brand-blue">192.9 mg</strong>
+                        </div>
                     </div>
-                </div>
+                    <p id="cbiDesc" class="text-sm lg:text-base text-gray-600 leading-relaxed mb-4">
+                        Khoáng chất thiết yếu hình thành hệ xương, răng chắc khỏe ở trẻ đang lớn (từ Calcium carbonate &amp; Tricalcium phosphate).
+                    </p>
+                    <p class="text-xs text-gray-400 italic border-t border-gray-100 pt-3">
+                        Nguồn dữ liệu: Bảng công bố thành phần dinh dưỡng CareMIL (Lon 800g · Khẩu phần 36g).
+                    </p>
+                </aside>
             </div>
         </div>
     </section>
 
-    <!-- 7. INGREDIENTS OVERVIEW -->
-    <section id="thanh-phan" class="py-12 lg:py-24 bg-brand-soft relative overflow-hidden">
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="text-center mb-10 reveal">
-                <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-4">Khu Vườn Dinh Dưỡng</h2>
-                <p class="text-sm lg:text-lg text-gray-600">Khám phá những dưỡng chất "vàng" được chắt lọc.</p>
-            </div>
-            <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
-                <div class="order-1 lg:order-2 lg:w-1/3 relative flex justify-center py-6 lg:py-0 reveal">
-                     <div class="absolute inset-0 flex items-center justify-center"><div class="w-64 h-64 lg:w-[500px] lg:h-[500px] bg-white rounded-full opacity-60 animate-pulse"></div></div>
-                     <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png" onerror="this.src='https://placehold.co/500x700/e0fbfc/1a4f8a?text=Product&font=baloo2'" alt="CareMIL Product" class="relative z-10 w-60 md:w-72 lg:w-96 drop-shadow-2xl transform hover:scale-105 transition duration-500">
+    <!-- 7.5. PRODUCT FORMULA & 3-TAB DECLARATION PANEL -->
+    <section id="detail-formula" class="py-16 lg:py-24 bg-gradient-to-b from-white to-blue-50/60 relative overflow-hidden">
+        <div class="container mx-auto px-4 lg:px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start max-w-6xl mx-auto">
+                <!-- Left Visual: Canister & Seals -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative bg-gradient-to-br from-blue-50 via-white to-brand-soft rounded-[36px] p-6 lg:p-10 border border-blue-100 shadow-soft text-center">
+                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/caremil-canister.png"
+                             alt="Lon sữa thực vật Dawn Bridge CareMIL 800g vị Vanilla"
+                             class="w-60 lg:w-72 mx-auto drop-shadow-2xl transform hover:scale-105 transition duration-500">
+                        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2.5 mt-6">
+                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-navy">23</strong><span class="text-xs text-gray-500 font-semibold">Vi chất</span></div>
+                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-blue">High</strong><span class="text-xs text-gray-500 font-semibold">Protein</span></div>
+                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-teal-600">MCT</strong><span class="text-xs text-gray-500 font-semibold">Từ dừa</span></div>
+                            <div class="bg-white rounded-2xl p-3 border border-blue-50 shadow-sm"><strong class="block text-lg font-display font-black text-brand-metal">800g</strong><span class="text-xs text-gray-500 font-semibold">22 khẩu phần</span></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-2 mt-4">
+                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">GMP Certified</span>
+                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">Made in Malaysia</span>
+                        <span class="px-3.5 py-1.5 rounded-full bg-white border border-blue-100 text-xs font-bold text-brand-navy shadow-sm">Fibregum™ Nexira</span>
+                    </div>
                 </div>
-                <div class="order-2 lg:order-1 lg:w-1/3 space-y-4 lg:space-y-6 w-full">
-                    <div class="bg-white p-4 lg:p-6 rounded-2xl lg:rounded-3xl shadow-soft flex items-center gap-4 border-l-4 lg:border-l-8 border-green-400 reveal delay-100"><div class="w-10 h-10 lg:w-12 lg:h-12 bg-green-100 rounded-full flex-shrink-0 flex items-center justify-center text-xl lg:text-2xl">🥜</div><div><h3 class="font-display font-bold text-base lg:text-lg text-brand-navy">Pea Protein Isolate</h3><p class="text-xs lg:text-sm text-gray-500">Đạm Đậu Hà Lan giúp bé tăng cân, chắc cơ.</p></div></div>
-                    <div class="bg-white p-4 lg:p-6 rounded-2xl lg:rounded-3xl shadow-soft flex items-center gap-4 border-l-4 lg:border-l-8 border-yellow-400 reveal delay-200"><div class="w-10 h-10 lg:w-12 lg:h-12 bg-yellow-100 rounded-full flex-shrink-0 flex items-center justify-center text-xl lg:text-2xl">🥥</div><div><h3 class="font-display font-bold text-base lg:text-lg text-brand-navy">MCT Oil</h3><p class="text-xs lg:text-sm text-gray-500">Chất béo tốt từ dừa, hấp thu nhanh, tốt cho não bộ.</p></div></div>
-                </div>
-                <div class="order-3 lg:order-3 lg:w-1/3 space-y-4 lg:space-y-6 w-full">
-                    <div class="bg-white p-4 lg:p-6 rounded-2xl lg:rounded-3xl shadow-soft flex items-center gap-4 border-r-4 lg:border-r-8 border-brand-blue reveal delay-100"><div class="lg:hidden w-10 h-10 bg-blue-100 rounded-full flex-shrink-0 flex items-center justify-center text-xl">🛡️</div><div class="flex-grow lg:text-right"><h3 class="font-display font-bold text-base lg:text-lg text-brand-navy">23 Vitamin & Khoáng</h3><p class="text-xs lg:text-sm text-gray-500">Kẽm, Canxi, Vitamin D3 tăng đề kháng.</p></div><div class="hidden lg:flex w-12 h-12 bg-blue-100 rounded-full flex-shrink-0 items-center justify-center text-2xl">🛡️</div></div>
-                    <div class="bg-white p-4 lg:p-6 rounded-2xl lg:rounded-3xl shadow-soft flex items-center gap-4 border-r-4 lg:border-r-8 border-brand-pink reveal delay-200"><div class="lg:hidden w-10 h-10 bg-pink-100 rounded-full flex-shrink-0 flex items-center justify-center text-xl">🍦</div><div class="flex-grow lg:text-right"><h3 class="font-display font-bold text-base lg:text-lg text-brand-navy">Hương Vani Tự Nhiên</h3><p class="text-xs lg:text-sm text-gray-500">Thơm dịu, ngọt nhẹ, bé nào cũng thích.</p></div><div class="hidden lg:flex w-12 h-12 bg-pink-100 rounded-full flex-shrink-0 items-center justify-center text-2xl">🍦</div></div>
+
+                <!-- Right: Info + 3-Tab Panel -->
+                <div class="lg:col-span-7 reveal delay-200">
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="px-3 py-1 rounded-full bg-brand-gold/25 text-brand-navy font-bold text-xs uppercase tracking-wide">Lon 800g</span>
+                        <span class="px-3 py-1 rounded-full bg-brand-blue/15 text-brand-blue font-bold text-xs uppercase tracking-wide">Vị Vanilla</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-100 text-brand-navy font-bold text-xs uppercase tracking-wide">Số CB: 01/NPF/2026</span>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-display font-black text-brand-navy mb-3">
+                        CareMIL <span class="text-brand-blue font-bold">Plant-Based Nutrition</span>
+                    </h2>
+                    <p class="text-sm lg:text-base text-gray-600 leading-relaxed mb-6">
+                        Công thức bột pha dinh dưỡng từ đạm đậu Hà Lan phân lập, gạo nảy mầm, dầu thực vật (hướng dương &amp; MCT), chất xơ hòa tan, lợi khuẩn kép và 23 vitamin – khoáng chất.
+                    </p>
+
+                    <!-- 3-Tab Bar -->
+                    <div class="bg-white rounded-3xl border border-blue-100 shadow-soft overflow-hidden">
+                        <div class="flex border-b border-slate-100 bg-slate-50/70 px-3 lg:px-5 pt-3 gap-1 overflow-x-auto" role="tablist" aria-label="Thông số sản phẩm CareMIL">
+                            <button type="button" class="formula-tab-btn px-4 py-3 text-xs lg:text-sm font-bold whitespace-nowrap border-b-2 border-brand-gold text-brand-navy bg-white rounded-t-xl" data-formula-tab="ingredients" role="tab" aria-selected="true">Thành phần</button>
+                            <button type="button" class="formula-tab-btn px-4 py-3 text-xs lg:text-sm font-bold whitespace-nowrap border-b-2 border-transparent text-gray-500 hover:text-brand-navy" data-formula-tab="nutrition" role="tab" aria-selected="false">Thông tin dinh dưỡng</button>
+                            <button type="button" class="formula-tab-btn px-4 py-3 text-xs lg:text-sm font-bold whitespace-nowrap border-b-2 border-transparent text-gray-500 hover:text-brand-navy" data-formula-tab="declaration" role="tab" aria-selected="false">Bản công bố &amp; Nhãn</button>
+                        </div>
+
+                        <!-- Tab 1: Ingredients -->
+                        <div id="formula-panel-ingredients" class="formula-panel p-5 lg:p-7 space-y-4">
+                            <p class="text-xs lg:text-sm text-gray-500">
+                                Danh sách thành phần theo <strong>Bản tự công bố sản phẩm số 01/NPF/2026</strong>:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs lg:text-sm">
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                                    <h4 class="font-bold text-brand-navy mb-1">Nền ngũ cốc &amp; Đạm thực vật</h4>
+                                    <p class="text-gray-600">Gạo nảy mầm (Germinated Rice), protein đậu Hà Lan phân lập (Pea Protein Isolate).</p>
+                                </div>
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                                    <h4 class="font-bold text-brand-navy mb-1">Chất béo thực vật</h4>
+                                    <p class="text-gray-600">Bột dầu thực vật gồm dầu hướng dương (Sunflower Oil) và chất béo chuỗi trung bình MCT từ dừa.</p>
+                                </div>
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                                    <h4 class="font-bold text-brand-navy mb-1">Chất xơ hòa tan (Prebiotic)</h4>
+                                    <p class="text-gray-600">Chất xơ hòa tan từ củ sắn, Fructooligosaccharides (FOS), gôm Acacia (<strong>Fibregum™</strong> – Nexira, Pháp).</p>
+                                </div>
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                                    <h4 class="font-bold text-brand-navy mb-1">Acid amin, Choline &amp; Lợi khuẩn</h4>
+                                    <p class="text-gray-600">L-glutamine, L-lysine, Choline bitartrate; <em>L. acidophilus</em> NCFM &amp; <em>B. lactis</em> Bi-07.</p>
+                                </div>
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100 md:col-span-2">
+                                    <h4 class="font-bold text-brand-navy mb-1">13 Vitamin &amp; 10 Khoáng chất</h4>
+                                    <p class="text-gray-600">
+                                        <strong>Vitamin:</strong> A, D3, E, K1, C, B1, B2, B3 (Niacin), B5, B6, B7 (D-biotin), B9 (Acid folic), B12.<br>
+                                        <strong>Khoáng chất:</strong> Canxi, Kali, Magie, Sắt, Kẽm, I-ốt, Selen, Natri, Clorua, Phốt pho.
+                                    </p>
+                                </div>
+                                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100 md:col-span-2">
+                                    <h4 class="font-bold text-brand-navy mb-1">Hương vị &amp; ổn định tự nhiên</h4>
+                                    <p class="text-gray-600">Chất tạo ngọt giống tự nhiên (INS 968 / Erythritol), bột hạt vani tự nhiên, INS 415 (Xanthan gum), INS 551.</p>
+                                </div>
+                            </div>
+                            <div class="bg-teal-50 border border-teal-200 rounded-2xl p-3.5 text-xs lg:text-sm text-brand-navy">
+                                <strong>Không chứa:</strong> Gluten · Casein · Lactose · Sữa động vật · Đậu nành · Phẩm màu · Chất bảo quản · Đường tinh luyện bổ sung.*
+                            </div>
+                            <p class="text-[11px] text-gray-400 italic">
+                                * &ldquo;Không bổ sung đường&rdquo; không đồng nghĩa không có đường tổng (đường tổng tự nhiên từ nguyên liệu là 2,8 g / khẩu phần 36g).
+                            </p>
+                        </div>
+
+                        <!-- Tab 2: Nutrition Facts -->
+                        <div id="formula-panel-nutrition" class="formula-panel p-5 lg:p-7 hidden">
+                            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                                <span class="text-xs lg:text-sm font-bold text-gray-600">Đơn vị hiển thị:</span>
+                                <div class="inline-flex bg-slate-100 p-1 rounded-full gap-1" role="group" aria-label="Chọn cột dinh dưỡng">
+                                    <button type="button" class="nutri-unit-btn px-3 py-1 rounded-full text-xs font-bold bg-brand-navy text-white shadow-sm" data-unit="both">Cả hai</button>
+                                    <button type="button" class="nutri-unit-btn px-3 py-1 rounded-full text-xs font-bold text-gray-600 hover:text-brand-navy" data-unit="serving">36g / ly</button>
+                                    <button type="button" class="nutri-unit-btn px-3 py-1 rounded-full text-xs font-bold text-gray-600 hover:text-brand-navy" data-unit="100g">100g bột</button>
+                                </div>
+                            </div>
+                            <div class="overflow-x-auto max-h-[420px] overflow-y-auto rounded-2xl border border-slate-100">
+                                <table class="w-full text-left border-collapse text-xs lg:text-sm" id="caremilNutriTable">
+                                    <thead class="bg-brand-navy text-white sticky top-0 z-10">
+                                        <tr>
+                                            <th class="p-3">Chỉ tiêu dinh dưỡng</th>
+                                            <th class="p-3 text-right col-100g">100 g bột</th>
+                                            <th class="p-3 text-right col-serving">Khẩu phần 36 g</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="caremilNutriTableBody" class="divide-y divide-slate-100 text-gray-700"></tbody>
+                                </table>
+                            </div>
+                            <p class="text-[11px] text-gray-400 italic mt-3">
+                                Hàm lượng chất dinh dưỡng trên thực tế không thấp hơn 80% giá trị công bố trên nhãn.
+                            </p>
+                        </div>
+
+                        <!-- Tab 3: Declaration & Label (3 Uploaded Images) -->
+                        <div id="formula-panel-declaration" class="formula-panel p-5 lg:p-7 hidden">
+                            <p class="text-xs lg:text-sm text-gray-600 mb-4">
+                                Hồ sơ pháp lý &amp; mẫu nhãn lưu hành chính thức của <strong>Thực phẩm bổ sung Bột dinh dưỡng CareMIL</strong> (Nhấn vào từng ảnh để phóng to):
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <button type="button"
+                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-1.jpg"
+                                        data-doc-title="Bản Tự Công Bố Sản Phẩm (Số 01/NPF/2026) — Trang 1">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-1.jpg"
+                                             alt="Bản tự công bố sản phẩm CareMIL trang 1"
+                                             class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
+                                    </div>
+                                    <strong class="block text-xs font-bold text-brand-navy">Bản tự công bố — Trang 1</strong>
+                                    <small class="text-[11px] text-gray-500">Số: 01/NPF/2026 · Thành phần</small>
+                                </button>
+
+                                <button type="button"
+                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-2.jpg"
+                                        data-doc-title="Bản Tự Công Bố Sản Phẩm (Số 01/NPF/2026) — Trang 2">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/cong-bo-trang-2.jpg"
+                                             alt="Bản tự công bố sản phẩm CareMIL trang 2"
+                                             class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
+                                    </div>
+                                    <strong class="block text-xs font-bold text-brand-navy">Bản tự công bố — Trang 2</strong>
+                                    <small class="text-[11px] text-gray-500">Quy chuẩn ATTP &amp; Xác nhận</small>
+                                </button>
+
+                                <button type="button"
+                                        class="doc-img-trigger group text-left bg-slate-50 rounded-2xl p-3 border border-slate-200 hover:border-brand-blue hover:shadow-lg transition"
+                                        data-doc-src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/nhan-san-pham-caremil.jpg"
+                                        data-doc-title="Mẫu Nhãn Sản Phẩm CareMIL 800g">
+                                    <div class="aspect-[3/4] rounded-xl overflow-hidden bg-white border border-slate-100 mb-2.5">
+                                        <img src="<?php echo esc_url( function_exists( 'get_template_directory_uri' ) ? get_template_directory_uri() : '' ); ?>/assets/img/nhan-san-pham-caremil.jpg"
+                                             alt="Mẫu nhãn sản phẩm CareMIL 800g"
+                                             class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                    </div>
+                                    <strong class="block text-xs font-bold text-brand-navy">Mẫu nhãn sản phẩm 800g</strong>
+                                    <small class="text-[11px] text-gray-500">Mã vạch: 9 555730 902427</small>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -583,28 +759,31 @@
                     Bộ 3 Dưỡng Chất Vàng <br>
                     <span class="text-brand-blue">Hỗ Trợ Trí Não & Thể Chất</span>
                 </h2>
-                <p class="text-sm lg:text-lg text-gray-600">Công thức đặc biệt bổ sung các axit amin thiết yếu giúp trẻ phát triển toàn diện.</p>
+                <p class="text-sm lg:text-lg text-gray-600">Công thức bổ sung bộ 3 L-lysine, Choline và L-glutamine với hàm lượng minh bạch, đồng hành cùng sức khỏe tiêu hóa, trí não và thể chất mỗi ngày.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
                 <!-- Card 1 -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-brand-blue hover:-translate-y-2 transition duration-300 reveal delay-100 flex flex-col items-center text-center">
-                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center text-4xl mb-6 text-brand-blue shadow-inner"><i class="fas fa-smile-beam"></i></div>
-                    <h3 class="text-2xl font-display font-bold text-brand-blue mb-4">L-lysine</h3>
-                    <ul class="text-left space-y-3 w-full"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Giảm Lo Âu:</strong> Giúp trẻ thư giãn, giảm căng thẳng thần kinh.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Tăng Cơ Bắp:</strong> Hỗ trợ tổng hợp protein, xây dựng khối cơ.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Kích Thích Ăn Ngon:</strong> Tăng cảm giác thèm ăn tự nhiên.</span></li></ul>
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center text-4xl mb-5 text-brand-blue shadow-inner"><i class="fas fa-smile-beam"></i></div>
+                    <h3 class="text-2xl font-display font-bold text-brand-blue mb-1">L-lysine</h3>
+                    <span class="inline-block text-[11px] font-bold text-brand-navy bg-blue-50 px-3 py-1 rounded-full mb-5">67 mg / 100g · 24,1 mg / 36g</span>
+                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Hấp Thu &amp; Tạo Collagen:</strong> Hỗ trợ hấp thu Canxi hiệu quả và tham gia tổng hợp collagen tự nhiên.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Phát Triển Khối Cơ:</strong> Góp phần tổng hợp protein, xây dựng cơ bắp và nền tảng thể chất.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Cân Bằng &amp; Ăn Ngon:</strong> Đồng hành cùng cảm giác ăn ngon miệng và tinh thần thoải mái hằng ngày.</span></li></ul>
                 </div>
                 <!-- Card 2 -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-blue-600 hover:-translate-y-2 transition duration-300 reveal delay-200 flex flex-col items-center text-center transform lg:scale-105 z-10 relative">
                     <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-brand-gold text-brand-navy text-xs font-bold px-4 py-1 rounded-full shadow-md">QUAN TRỌNG CHO NÃO BỘ</div>
-                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center text-4xl mb-6 text-white shadow-lg"><i class="fas fa-brain"></i></div>
-                    <h3 class="text-2xl font-display font-bold text-blue-800 mb-4">Choline</h3>
-                    <ul class="text-left space-y-3 w-full"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Kỹ Năng Vận Động:</strong> Cải thiện sự phối hợp giữa não bộ và cơ bắp.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Phát Triển Nhận Thức:</strong> Tăng cường trí nhớ và khả năng tập trung.</span></li></ul>
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center text-4xl mb-5 text-white shadow-lg"><i class="fas fa-brain"></i></div>
+                    <h3 class="text-2xl font-display font-bold text-blue-800 mb-1">Choline</h3>
+                    <span class="inline-block text-[11px] font-bold text-blue-800 bg-blue-50 px-3 py-1 rounded-full mb-5">150 mg / 100g · 54 mg / 36g</span>
+                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Kết Nối &amp; Vận Động:</strong> Tham gia tổng hợp acetylcholine, hỗ trợ dẫn truyền thần kinh và phối hợp vận động.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Trí Nhớ &amp; Tập Trung:</strong> Góp phần nuôi dưỡng tế bào não bộ, hỗ trợ khả năng ghi nhớ và tiếp thu ở trẻ.</span></li></ul>
                 </div>
                 <!-- Card 3 -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-purple-500 hover:-translate-y-2 transition duration-300 reveal delay-300 flex flex-col items-center text-center">
-                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center text-4xl mb-6 text-purple-600 shadow-inner"><i class="fas fa-shield-alt"></i></div>
-                    <h3 class="text-2xl font-display font-bold text-purple-600 mb-4">L-glutamine</h3>
-                    <ul class="text-left space-y-3 w-full"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Tăng Cường Miễn Dịch:</strong> Củng cố hàng rào bảo vệ cơ thể.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Phục Hồi Đường Ruột:</strong> Hỗ trợ tái tạo niêm mạc ruột, giảm viêm nhiễm.</span></li></ul>
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center text-4xl mb-5 text-purple-600 shadow-inner"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-2xl font-display font-bold text-purple-600 mb-1">L-glutamine</h3>
+                    <span class="inline-block text-[11px] font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full mb-5">5.000 mg / 100g · 1.800 mg / 36g</span>
+                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Miễn Dịch Tự Nhiên:</strong> Góp phần củng cố hàng rào bảo vệ tự nhiên của cơ thể.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Nuôi Dưỡng Niêm Mạc Ruột:</strong> Nguồn năng lượng ưu tiên giúp duy trì cấu trúc thành ruột khỏe mạnh và êm dịu.</span></li></ul>
                 </div>
             </div>
         </div>
@@ -635,11 +814,11 @@
                 <div class="lg:w-1/2 space-y-6 reveal delay-200">
                     <div class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full font-bold text-sm mb-2"><i class="fas fa-star mr-2"></i> Thành Phần Vàng</div>
                     <h2 class="text-3xl md:text-4xl lg:text-5xl font-display font-black text-brand-navy leading-tight">Chất Xơ Thế Hệ Mới <br><span class="text-green-500">Nuôi Dưỡng Đường Ruột</span></h2>
-                    <p class="text-lg text-gray-600 leading-relaxed"><strong>Fibregum™</strong> là chất xơ hòa tan 100% từ thực vật (cây Acacia), nhập khẩu từ Pháp. Giải pháp tiêu hóa vượt trội cho trẻ nhạy cảm.</p>
+                    <p class="text-lg text-gray-600 leading-relaxed"><strong>Fibregum™</strong> (nhãn hiệu từ Nexira, Pháp) là chất xơ hòa tan 100% từ nhựa cây Acacia tự nhiên, kết hợp cùng FOS và chất xơ củ sắn trong CareMIL — dịu nhẹ cho hệ tiêu hóa nhạy cảm.</p>
                     <ul class="space-y-4 mt-6">
-                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-green-500 flex-shrink-0 text-xl"><i class="fas fa-leaf"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Siêu Prebiotic</h4><p class="text-sm text-gray-500">Thức ăn cho lợi khuẩn, cân bằng hệ vi sinh.</p></div></li>
-                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-brand-blue flex-shrink-0 text-xl"><i class="fas fa-check-double"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Dung Nạp Tốt</h4><p class="text-sm text-gray-500">Êm bụng, không gây đầy hơi, chướng bụng.</p></div></li>
-                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-yellow-50 flex items-center justify-center text-brand-gold flex-shrink-0 text-xl"><i class="fas fa-shield-cat"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Bảo Vệ Niêm Mạc</h4><p class="text-sm text-gray-600">Củng cố hàng rào bảo vệ ruột, ngăn ngừa rò rỉ ruột.</p></div></li>
+                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-green-500 flex-shrink-0 text-xl"><i class="fas fa-leaf"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Prebiotic Tự Nhiên</h4><p class="text-sm text-gray-500">Nguồn dinh dưỡng cho lợi khuẩn <em>L. acidophilus</em> NCFM &amp; <em>B. lactis</em> Bi-07, góp phần cân bằng hệ vi sinh.</p></div></li>
+                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-brand-blue flex-shrink-0 text-xl"><i class="fas fa-check-double"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Dung Nạp Êm Ái</h4><p class="text-sm text-gray-500">Hòa tan mịn, ít gây sinh hơi đột ngột, giúp bụng nhỏ dễ chịu và hạn chế đầy hơi.</p></div></li>
+                        <li class="flex items-start gap-4"><div class="w-10 h-10 rounded-full bg-yellow-50 flex items-center justify-center text-brand-gold flex-shrink-0 text-xl"><i class="fas fa-shield-cat"></i></div><div><h4 class="font-bold text-brand-navy text-lg">Hỗ Trợ Hàng Rào Ruột</h4><p class="text-sm text-gray-600">Đồng hành nuôi dưỡng niêm mạc tiêu hóa khỏe mạnh và hấp thu dưỡng chất ổn định mỗi ngày.</p></div></li>
                     </ul>
                 </div>
             </div>
@@ -797,11 +976,226 @@
         </div>
     </footer>
 
+    <!-- Document Image Lightbox Modal -->
+    <div id="caremilDocModal" class="fixed inset-0 z-[120] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="caremilDocModalTitle">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+                <h3 id="caremilDocModalTitle" class="font-display font-bold text-base lg:text-lg text-brand-navy">Hồ sơ sản phẩm</h3>
+                <button type="button" id="caremilDocModalClose" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-gray-600 flex items-center justify-center text-lg" aria-label="Đóng">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="p-4 lg:p-6 overflow-auto bg-slate-50 flex justify-center">
+                <img id="caremilDocModalImg" src="" alt="Tài liệu công bố CareMIL" class="max-w-full h-auto rounded-xl shadow-md">
+            </div>
+        </div>
+    </div>
+
     <!-- Scripts -->
     <script>
         function reveal() { var reveals = document.querySelectorAll(".reveal"); for (var i = 0; i < reveals.length; i++) { var windowHeight = window.innerHeight; var elementTop = reveals[i].getBoundingClientRect().top; var elementVisible = 50; if (elementTop < windowHeight - elementVisible) { reveals[i].classList.add("active"); } } }
         window.addEventListener("scroll", reveal); reveal();
         function toggleMobileMenu() { const menu = document.getElementById('mobile-menu'); const icon = document.getElementById('menu-icon'); menu.classList.toggle('open'); if (menu.classList.contains('open')) { icon.classList.remove('fa-bars'); icon.classList.add('fa-times'); } else { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); } }
+
+        // Nutrient Disclosure Map (27 nutrients)
+        (function initCaremilNutrientMap() {
+            const NUTRIENT_BUBBLES = [
+                { cat: 'core', name: 'Đạm thực vật', p100: '14.6 g', p36: '5.3 g', desc: 'Cung cấp từ protein đậu Hà Lan phân lập (Pea Protein Isolate) kết hợp nền gạo nảy mầm, dễ dung nạp cho trẻ kiêng sữa động vật.' },
+                { cat: 'core', name: 'L. acidophilus NCFM', p100: '1 × 10⁹ cfu', p36: '3.6 × 10⁸ cfu', desc: 'Chủng lợi khuẩn đường ruột giúp hỗ trợ cân bằng hệ vi sinh và tiêu hóa khỏe mạnh.' },
+                { cat: 'core', name: 'B. lactis Bi-07', p100: '1 × 10⁹ cfu', p36: '3.6 × 10⁸ cfu', desc: 'Chủng lợi khuẩn kết hợp cùng L. acidophilus NCFM, đồng hành bảo vệ và cân bằng hệ vi sinh đường ruột.' },
+                { cat: 'core', name: 'Chất xơ & FOS', p100: '10.5 g (FOS 1.1g)', p36: '3.8 g (FOS 0.4g)', desc: 'Hệ chất xơ hòa tan kép gồm chất xơ từ sắn, FOS và gôm Acacia Fibregum™ (nhãn hiệu của Nexira, Pháp).' },
+                { cat: 'core', name: 'MCT & Dầu hướng dương', p100: 'Chất béo 10.8 g', p36: 'Chất béo 3.9 g', desc: 'Bột dầu thực vật cung cấp năng lượng nhanh từ MCT dầu dừa và acid béo thiết yếu từ dầu hướng dương. 0 mg Cholesterol.' },
+                { cat: 'amino', name: 'L-glutamine', p100: '5000 mg', p36: '1800 mg', desc: 'Acid amin hỗ trợ hàng rào niêm mạc ruột, hệ miễn dịch tự nhiên và phát triển cơ bắp ở trẻ em.' },
+                { cat: 'amino', name: 'Choline', p100: '150.0 mg', p36: '54.0 mg', desc: 'Tiền chất dẫn truyền thần kinh acetylcholine, góp phần hỗ trợ phát triển não bộ, trí nhớ và vận động.' },
+                { cat: 'amino', name: 'L-lysine', p100: '67.0 mg', p36: '24.1 mg', desc: 'Ghi riêng trên bảng nhãn (chưa tính lysine trong protein nền). Hỗ trợ hấp thu Canxi, tạo collagen và phát triển cơ.' },
+                { cat: 'mineral', name: 'Canxi', p100: '535.7 mg', p36: '192.9 mg', desc: 'Khoáng chất thiết yếu hình thành hệ xương, răng chắc khỏe ở trẻ đang lớn (từ Calcium carbonate & Tricalcium phosphate).' },
+                { cat: 'mineral', name: 'Phốt pho', p100: '234 mg', p36: '84 mg', desc: 'Phối hợp cùng Canxi duy trì cấu trúc xương răng và chuyển hóa năng lượng tế bào.' },
+                { cat: 'mineral', name: 'Magie', p100: '88.9 mg', p36: '32.0 mg', desc: 'Tham gia hơn 300 phản ứng enzyme, hỗ trợ chức năng cơ, dẫn truyền thần kinh và thư giãn.' },
+                { cat: 'mineral', name: 'Sắt', p100: '7.5 mg', p36: '2.7 mg', desc: 'Hỗ trợ tạo hồng cầu, vận chuyển oxy và duy trì năng lượng tỉnh táo mỗi ngày.' },
+                { cat: 'mineral', name: 'Kẽm', p100: '8.1 mg', p36: '2.9 mg', desc: 'Đóng vai trò quan trọng đối với hệ miễn dịch, vị giác (ăn ngon miệng) và phát triển thể chất.' },
+                { cat: 'mineral', name: 'Kali', p100: '370.0 mg', p36: '133.2 mg', desc: 'Khoáng chất điện giải duy trì cân bằng dịch và hoạt động bình thường của cơ.' },
+                { cat: 'mineral', name: 'Natri', p100: '84 mg', p36: '30.2 mg', desc: 'Hàm lượng natri thấp, cân đối điện giải tự nhiên cho trẻ nhỏ.' },
+                { cat: 'mineral', name: 'Clorua', p100: '215 mg', p36: '77 mg', desc: 'Hỗ trợ cân bằng điện giải và môi trường dịch vị tiêu hóa.' },
+                { cat: 'mineral', name: 'I-ốt', p100: '80.4 µg', p36: '28.9 µg', desc: 'Thiết yếu cho tổng hợp hormone tuyến giáp, tăng trưởng thể chất và phát triển nhận thức.' },
+                { cat: 'mineral', name: 'Selen', p100: '12.9 µg', p36: '4.6 µg', desc: 'Chất chống oxy hóa vi lượng bảo vệ tế bào và hỗ trợ miễn dịch.' },
+                { cat: 'vitamin', name: 'Vitamin A', p100: '540.0 µg', p36: '194.4 µg', desc: 'Hỗ trợ thị lực khỏe mạnh, biểu mô niêm mạc và sức đề kháng.' },
+                { cat: 'vitamin', name: 'Vitamin D3', p100: '9.4 µg', p36: '3.4 µg', desc: 'Tăng cường hấp thu Canxi và Phốt pho, hỗ trợ hệ xương và miễn dịch.' },
+                { cat: 'vitamin', name: 'Vitamin E', p100: '6.3 mg', p36: '2.3 mg', desc: 'Chống oxy hóa, góp phần bảo vệ màng tế bào trước gốc tự do.' },
+                { cat: 'vitamin', name: 'Vitamin K1', p100: '30.0 µg', p36: '10.8 µg', desc: 'Tham gia vào quá trình đông máu bình thường và khoáng hóa xương.' },
+                { cat: 'vitamin', name: 'Vitamin C', p100: '67.5 mg', p36: '24.3 mg', desc: 'Tăng cường sức đề kháng tự nhiên, hỗ trợ tổng hợp collagen và hấp thu sắt thực vật.' },
+                { cat: 'vitamin', name: 'Vitamin B1', p100: '0.8 mg', p36: '0.3 mg', desc: 'Thiamine hỗ trợ chuyển hóa carbohydrate thành năng lượng.' },
+                { cat: 'vitamin', name: 'Vitamin B2', p100: '1.1 mg', p36: '0.4 mg', desc: 'Riboflavin giúp duy trì chuyển hóa năng lượng và sức khỏe da, niêm mạc.' },
+                { cat: 'vitamin', name: 'Vitamin B3', p100: '6.0 mg', p36: '2.2 mg', desc: 'Niacin góp phần duy trì chức năng hệ thần kinh và giảm mệt mỏi.' },
+                { cat: 'vitamin', name: 'Vitamin B5', p100: '4.2 mg', p36: '1.5 mg', desc: 'Pantothenic acid tham gia tổng hợp năng lượng và hoạt động tinh thần.' },
+                { cat: 'vitamin', name: 'Vitamin B6', p100: '7.2 mg', p36: '2.6 mg', desc: 'Hỗ trợ chuyển hóa protein và tổng hợp chất dẫn truyền thần kinh.' },
+                { cat: 'vitamin', name: 'Vitamin B7', p100: '16.5 µg', p36: '5.9 µg', desc: 'Biotin góp phần duy trì chuyển hóa đa lượng và sức khỏe tóc, da.' },
+                { cat: 'vitamin', name: 'Folic Acid (B9)', p100: '165.0 µg', p36: '59.4 µg', desc: 'Quan trọng cho quá trình phân chia tế bào và tạo máu.' },
+                { cat: 'vitamin', name: 'Vitamin B12', p100: '2.7 µg', p36: '1.0 µg', desc: 'Vitamin nhóm B thiết yếu trong chế độ ăn thực vật, hỗ trợ tạo máu và thần kinh.' },
+            ];
+            const CAT_LABELS = { core: 'Nền & Lợi khuẩn', vitamin: 'Vitamin', mineral: 'Khoáng chất', amino: 'Acid amin & Choline' };
+            const cloud = document.getElementById('caremilBubbleCloud');
+            if (!cloud) return;
+            const cbiCat = document.getElementById('cbiCat');
+            const cbiName = document.getElementById('cbiName');
+            const cbi100g = document.getElementById('cbi100g');
+            const cbi36g = document.getElementById('cbi36g');
+            const cbiDesc = document.getElementById('cbiDesc');
+
+            const showNutrient = (name) => {
+                const item = NUTRIENT_BUBBLES.find((x) => x.name === name);
+                if (!item) return;
+                cbiCat.textContent = CAT_LABELS[item.cat];
+                cbiName.textContent = item.name;
+                cbi100g.textContent = item.p100;
+                cbi36g.textContent = item.p36;
+                cbiDesc.textContent = item.desc;
+                cloud.querySelectorAll('.caremil-nb').forEach((btn) => {
+                    const active = btn.dataset.name === name;
+                    btn.className = active
+                        ? 'caremil-nb px-3.5 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-brand-navy text-white shadow-md ring-2 ring-brand-blue/40 scale-105'
+                        : 'caremil-nb px-3.5 py-2 rounded-full text-xs lg:text-sm font-semibold transition bg-blue-50/70 text-brand-navy border border-blue-100 hover:bg-brand-blue/15';
+                });
+            };
+
+            const renderBubbles = (filter) => {
+                const list = filter === 'all' ? NUTRIENT_BUBBLES : NUTRIENT_BUBBLES.filter((n) => n.cat === filter);
+                cloud.innerHTML = list.map((n) => `<button type="button" class="caremil-nb" data-name="${n.name}">${n.name}</button>`).join('');
+                cloud.querySelectorAll('.caremil-nb').forEach((btn) => {
+                    btn.addEventListener('click', () => showNutrient(btn.dataset.name));
+                });
+                if (list[0]) showNutrient(list[0].name);
+            };
+
+            const allBtn = document.querySelector('.nutri-filter-pill[data-filter="all"]');
+            if (allBtn) allBtn.textContent = `Tất cả (${NUTRIENT_BUBBLES.length})`;
+            renderBubbles('all');
+
+            document.querySelectorAll('.nutri-filter-pill').forEach((pill) => {
+                pill.addEventListener('click', () => {
+                    document.querySelectorAll('.nutri-filter-pill').forEach((p) => {
+                        p.className = 'nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-white text-brand-navy border border-blue-100 hover:bg-blue-50';
+                    });
+                    pill.className = 'nutri-filter-pill px-4 py-2 rounded-full text-xs lg:text-sm font-bold transition bg-brand-navy text-white shadow-md';
+                    renderBubbles(pill.dataset.filter);
+                });
+            });
+        })();
+
+        // Formula 3-Tab Switcher, Nutrition Table & Document Lightbox
+        (function initCaremilFormulaTabs() {
+            const tabBtns = document.querySelectorAll('.formula-tab-btn');
+            const panels = document.querySelectorAll('.formula-panel');
+            tabBtns.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const target = btn.dataset.formulaTab;
+                    tabBtns.forEach((b) => {
+                        const active = b.dataset.formulaTab === target;
+                        b.setAttribute('aria-selected', active ? 'true' : 'false');
+                        b.className = active
+                            ? 'formula-tab-btn px-4 py-3 text-xs lg:text-sm font-bold whitespace-nowrap border-b-2 border-brand-gold text-brand-navy bg-white rounded-t-xl'
+                            : 'formula-tab-btn px-4 py-3 text-xs lg:text-sm font-bold whitespace-nowrap border-b-2 border-transparent text-gray-500 hover:text-brand-navy';
+                    });
+                    panels.forEach((p) => {
+                        p.classList.toggle('hidden', p.id !== 'formula-panel-' + target);
+                    });
+                });
+            });
+
+            const NUTRITION_ROWS = [
+                { type: 'sec', name: 'Năng lượng & Đa lượng' },
+                { name: 'Năng lượng (Energy)', p100: '389 kcal', p36: '140 kcal' },
+                { name: 'Chất béo (Fat)', p100: '10.8 g', p36: '3.9 g' },
+                { name: 'Acid béo không bão hòa đơn', p100: '0.4 g', p36: '0.1 g', sub: true },
+                { name: 'Acid béo không bão hòa đa', p100: '1.3 g', p36: '0.5 g', sub: true },
+                { name: 'Acid béo bão hòa', p100: '9.3 g', p36: '3.3 g', sub: true },
+                { name: 'Acid béo trans', p100: '0 g', p36: '0 g', sub: true },
+                { name: 'Cholesterol', p100: '0 mg', p36: '0 mg' },
+                { name: 'Chất đạm (Protein)', p100: '14.6 g', p36: '5.3 g' },
+                { name: 'Carbohydrate', p100: '52.3 g', p36: '18.8 g' },
+                { name: 'Đường tổng (Total Sugars)', p100: '7.7 g', p36: '2.8 g', sub: true },
+                { name: 'Chất xơ (Dietary Fibre)', p100: '10.5 g', p36: '3.8 g' },
+                { name: 'Fructooligosaccharides (FOS)', p100: '1.1 g', p36: '0.4 g', sub: true },
+                { type: 'sec', name: '13 Vitamin' },
+                { name: 'Vitamin A', p100: '540.0 µg', p36: '194.4 µg' },
+                { name: 'Vitamin D3', p100: '9.4 µg', p36: '3.4 µg' },
+                { name: 'Vitamin E', p100: '6.3 mg', p36: '2.3 mg' },
+                { name: 'Vitamin K1', p100: '30.0 µg', p36: '10.8 µg' },
+                { name: 'Vitamin C', p100: '67.5 mg', p36: '24.3 mg' },
+                { name: 'Vitamin B9 (Folic Acid)', p100: '165.0 µg', p36: '59.4 µg' },
+                { name: 'Vitamin B1 (Thiamine)', p100: '0.8 mg', p36: '0.3 mg' },
+                { name: 'Vitamin B2 (Riboflavin)', p100: '1.1 mg', p36: '0.4 mg' },
+                { name: 'Vitamin B6 (Pyridoxine)', p100: '7.2 mg', p36: '2.6 mg' },
+                { name: 'Vitamin B12 (Cyanocobalamin)', p100: '2.7 µg', p36: '1.0 µg' },
+                { name: 'Vitamin B3 (Niacin)', p100: '6.0 mg', p36: '2.2 mg' },
+                { name: 'Vitamin B5 (Pantothenic Acid)', p100: '4.2 mg', p36: '1.5 mg' },
+                { name: 'Vitamin B7 (Biotin)', p100: '16.5 µg', p36: '5.9 µg' },
+                { type: 'sec', name: '10 Khoáng chất' },
+                { name: 'Natri (Sodium)', p100: '84 mg', p36: '30.2 mg' },
+                { name: 'Kali (Potassium)', p100: '370.0 mg', p36: '133.2 mg' },
+                { name: 'Clorua (Chloride)', p100: '215 mg', p36: '77 mg' },
+                { name: 'Canxi (Calcium)', p100: '535.7 mg', p36: '192.9 mg' },
+                { name: 'Phốt pho (Phosphorus)', p100: '234 mg', p36: '84 mg' },
+                { name: 'Magie (Magnesium)', p100: '88.9 mg', p36: '32.0 mg' },
+                { name: 'Sắt (Iron)', p100: '7.5 mg', p36: '2.7 mg' },
+                { name: 'Kẽm (Zinc)', p100: '8.1 mg', p36: '2.9 mg' },
+                { name: 'I-ốt (Iodine)', p100: '80.4 µg', p36: '28.9 µg' },
+                { name: 'Selen (Selenium)', p100: '12.9 µg', p36: '4.6 µg' },
+                { type: 'sec', name: 'Dưỡng chất chuyên biệt' },
+                { name: 'Choline', p100: '150.0 mg', p36: '54.0 mg' },
+                { name: 'L-lysine', p100: '67.0 mg', p36: '24.1 mg' },
+                { name: 'L-glutamine', p100: '5000 mg', p36: '1800 mg' },
+                { name: 'Probiotic (NCFM & Bi-07)', p100: '1 × 10⁹ cfu', p36: '3.6 × 10⁸ cfu' },
+            ];
+
+            const tbody = document.getElementById('caremilNutriTableBody');
+            if (tbody) {
+                tbody.innerHTML = NUTRITION_ROWS.map((row) => {
+                    if (row.type === 'sec') {
+                        return `<tr class="bg-blue-50/80"><td colspan="3" class="px-3 py-2 font-display font-bold text-brand-navy text-xs uppercase tracking-wider">${row.name}</td></tr>`;
+                    }
+                    return `<tr class="hover:bg-slate-50"><td class="p-3 ${row.sub ? 'pl-6 text-gray-500' : 'font-semibold text-brand-navy'}">${row.name}</td><td class="p-3 text-right col-100g">${row.p100}</td><td class="p-3 text-right font-semibold text-brand-blue col-serving">${row.p36}</td></tr>`;
+                }).join('');
+            }
+
+            const unitBtns = document.querySelectorAll('.nutri-unit-btn');
+            const tableEl = document.getElementById('caremilNutriTable');
+            unitBtns.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const mode = btn.dataset.unit;
+                    unitBtns.forEach((b) => {
+                        const active = b.dataset.unit === mode;
+                        b.className = active
+                            ? 'nutri-unit-btn px-3 py-1 rounded-full text-xs font-bold bg-brand-navy text-white shadow-sm'
+                            : 'nutri-unit-btn px-3 py-1 rounded-full text-xs font-bold text-gray-600 hover:text-brand-navy';
+                    });
+                    if (!tableEl) return;
+                    tableEl.querySelectorAll('.col-100g').forEach((el) => { el.style.display = mode === 'serving' ? 'none' : ''; });
+                    tableEl.querySelectorAll('.col-serving').forEach((el) => { el.style.display = mode === '100g' ? 'none' : ''; });
+                });
+            });
+
+            // Lightbox Modal for Declaration Images
+            const modal = document.getElementById('caremilDocModal');
+            const modalImg = document.getElementById('caremilDocModalImg');
+            const modalTitle = document.getElementById('caremilDocModalTitle');
+            const closeBtn = document.getElementById('caremilDocModalClose');
+            if (modal && modalImg && modalTitle) {
+                document.querySelectorAll('.doc-img-trigger').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        modalImg.src = btn.dataset.docSrc || '';
+                        modalTitle.textContent = btn.dataset.docTitle || 'Hồ sơ sản phẩm';
+                        modal.classList.remove('hidden');
+                        modal.classList.add('flex');
+                    });
+                });
+                const closeModal = () => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                };
+                if (closeBtn) closeBtn.addEventListener('click', closeModal);
+                modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+            }
+        })();
     </script>
 </body>
 <?php wp_footer(); ?>
