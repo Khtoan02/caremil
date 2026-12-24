@@ -917,6 +917,72 @@
         </div>
     </section>
 
+    <!-- 11.5. FAQ ACCORDION -->
+    <section id="faq" class="py-16 lg:py-24 bg-white border-t border-gray-100">
+        <div class="container mx-auto px-4 lg:px-6 max-w-4xl">
+            <div class="text-center mb-10 lg:mb-14 reveal">
+                <span class="inline-block py-1 px-4 rounded-full bg-brand-blue/10 text-brand-blue font-bold text-xs lg:text-sm tracking-wider uppercase mb-3">
+                    Hỏi Đáp Cùng Phụ Huynh
+                </span>
+                <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy">
+                    Những Câu Hỏi Thường Gặp
+                </h2>
+            </div>
+
+            <div class="space-y-4 reveal delay-100" id="caremilFaqList">
+                <div class="caremil-faq-item bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden transition">
+                    <button type="button" class="caremil-faq-q w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left font-display font-bold text-base lg:text-lg text-brand-navy hover:text-brand-blue transition" aria-expanded="true">
+                        <span>CareMIL khác gì so với sữa bò công thức thông thường?</span>
+                        <span class="caremil-faq-icon w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center text-brand-blue flex-shrink-0 text-lg font-bold">−</span>
+                    </button>
+                    <div class="caremil-faq-a px-5 lg:px-6 pb-5 lg:pb-6 text-sm lg:text-base text-gray-600 leading-relaxed">
+                        CareMIL hoàn toàn có nguồn gốc từ thực vật (đạm đậu Hà Lan phân lập, gạo nảy mầm, dầu hướng dương &amp; dầu dừa MCT), không chứa <strong>Casein</strong>, <strong>Lactose</strong>, <strong>Gluten</strong> hay <strong>đậu nành</strong>. Sản phẩm đồng thời kết hợp 2 chủng lợi khuẩn, hệ chất xơ hòa tan kép (FOS, Fibregum™) cùng bộ 3 L-glutamine, Choline và L-lysine.
+                    </div>
+                </div>
+
+                <div class="caremil-faq-item bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden transition">
+                    <button type="button" class="caremil-faq-q w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left font-display font-bold text-base lg:text-lg text-brand-navy hover:text-brand-blue transition" aria-expanded="false">
+                        <span>Nhãn ghi &ldquo;Không bổ sung đường&rdquo;, vì sao bảng dinh dưỡng vẫn có 2,8g đường tổng?</span>
+                        <span class="caremil-faq-icon w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center text-brand-blue flex-shrink-0 text-lg font-bold">+</span>
+                    </button>
+                    <div class="caremil-faq-a hidden px-5 lg:px-6 pb-5 lg:pb-6 text-sm lg:text-base text-gray-600 leading-relaxed">
+                        &ldquo;No Added Sugar&rdquo; nghĩa là không thêm đường tinh luyện (như sucrose) trong công thức; sản phẩm dùng <strong>Erythritol</strong> và bột hạt vani tự nhiên để tạo vị dịu nhẹ. Lượng đường tổng 7,7g/100g (2,8g/khẩu phần 36g) đến tự nhiên từ các nguyên liệu nền thực vật như gạo nảy mầm.
+                    </div>
+                </div>
+
+                <div class="caremil-faq-item bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden transition">
+                    <button type="button" class="caremil-faq-q w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left font-display font-bold text-base lg:text-lg text-brand-navy hover:text-brand-blue transition" aria-expanded="false">
+                        <span>Trẻ mấy tuổi có thể dùng CareMIL?</span>
+                        <span class="caremil-faq-icon w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center text-brand-blue flex-shrink-0 text-lg font-bold">+</span>
+                    </button>
+                    <div class="caremil-faq-a hidden px-5 lg:px-6 pb-5 lg:pb-6 text-sm lg:text-base text-gray-600 leading-relaxed">
+                        Theo bảng khẩu phần gợi ý trên bao bì, CareMIL phù hợp tham khảo cho trẻ <strong>3–4 tuổi (2 ly/ngày)</strong> và <strong>5–12 tuổi (3 ly/ngày)</strong>. Với trẻ từ 1–3 tuổi hoặc trẻ có nhu cầu dinh dưỡng đặc biệt, phụ huynh nên tham khảo thêm ý kiến bác sĩ hoặc chuyên gia dinh dưỡng.
+                    </div>
+                </div>
+
+                <div class="caremil-faq-item bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden transition">
+                    <button type="button" class="caremil-faq-q w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left font-display font-bold text-base lg:text-lg text-brand-navy hover:text-brand-blue transition" aria-expanded="false">
+                        <span>Nên pha bằng nước nóng sôi để bột tan nhanh hơn không?</span>
+                        <span class="caremil-faq-icon w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center text-brand-blue flex-shrink-0 text-lg font-bold">+</span>
+                    </button>
+                    <div class="caremil-faq-a hidden px-5 lg:px-6 pb-5 lg:pb-6 text-sm lg:text-base text-gray-600 leading-relaxed">
+                        Không nên pha trực tiếp bằng nước đang sôi. Hãy đun sôi nước 5 phút rồi để nguội xuống khoảng <strong>40–45°C</strong> trước khi cho bột vào khuấy tan — điều này giúp bảo toàn hoạt lực của hai chủng lợi khuẩn <em>Lactobacillus acidophilus</em> NCFM và <em>Bifidobacterium lactis</em> Bi-07 cũng như các vitamin nhạy nhiệt.
+                    </div>
+                </div>
+
+                <div class="caremil-faq-item bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden transition">
+                    <button type="button" class="caremil-faq-q w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left font-display font-bold text-base lg:text-lg text-brand-navy hover:text-brand-blue transition" aria-expanded="false">
+                        <span>CareMIL được sản xuất ở đâu và bảo quản thế nào?</span>
+                        <span class="caremil-faq-icon w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center text-brand-blue flex-shrink-0 text-lg font-bold">+</span>
+                    </button>
+                    <div class="caremil-faq-a hidden px-5 lg:px-6 pb-5 lg:pb-6 text-sm lg:text-base text-gray-600 leading-relaxed">
+                        Sản phẩm do <strong>Omega Health Products Sdn Bhd</strong> (Bandar Teknologi Kajang, Selangor, Malaysia) sản xuất đạt chuẩn <strong>GMP &amp; Halal</strong>, thuộc sở hữu của <strong>Dawn Bridge Sdn Bhd</strong> (Johor Bahru, Malaysia) và phân phối chính thức tại Việt Nam bởi <strong>Công ty TNHH Thực Phẩm NP</strong>. Chưa mở nắp bảo quản nơi khô ráo thoáng mát; sau khi mở nắp đậy kín, không để tủ lạnh và dùng hết trong vòng 1 tháng.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 12. FOOTER -->
     <footer class="bg-white pt-12 lg:pt-20 pb-8 lg:pb-10 mt-0 relative" id="order">
         <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-brand-blue via-brand-pink to-brand-gold"></div>
@@ -1213,6 +1279,20 @@
                 if (closeBtn) closeBtn.addEventListener('click', closeModal);
                 modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
             }
+
+            // FAQ Accordion
+            document.querySelectorAll('.caremil-faq-q').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const item = btn.closest('.caremil-faq-item');
+                    const answer = item ? item.querySelector('.caremil-faq-a') : null;
+                    const icon = btn.querySelector('.caremil-faq-icon');
+                    if (!answer) return;
+                    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+                    btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+                    answer.classList.toggle('hidden', isOpen);
+                    if (icon) icon.textContent = isOpen ? '+' : '−';
+                });
+            });
         })();
     </script>
 </body>
