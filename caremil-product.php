@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareMIL - Dinh Dưỡng Chuyên Biệt cho Trẻ Đặc Biệt</title>
-    <meta name="description" content="Sữa hạt CareMIL - Giải pháp dinh dưỡng thực vật chuyên biệt cho trẻ có nhu cầu đặc biệt, không Gluten, không Casein, hỗ trợ tiêu hóa và phát triển toàn diện.">
+    <meta name="description" content="Thức uống dinh dưỡng thực vật CareMIL - Công thức không Gluten, không Casein, không Lactose, hỗ trợ tiêu hóa dịu nhẹ và bổ sung 23 vitamin & khoáng chất.">
     <?php wp_head(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -280,12 +280,16 @@
                         </span>
                     </h1>
                     <p class="text-lg md:text-xl text-gray-600 font-medium leading-relaxed max-w-lg mx-auto lg:mx-0">
-                        Giải pháp hỗ trợ dinh dưỡng cho trẻ gặp khó khăn về tiêu hóa, hành vi và ngôn ngữ.
+                        Thức uống dinh dưỡng từ thực vật dịu nhẹ — kết hợp đạm đậu Hà Lan phân lập, gạo nảy mầm, dầu MCT, chất xơ FOS &amp; Fibregum™, lợi khuẩn kép và 23 vitamin &amp; khoáng chất.
                         <br>
-                        <strong>Hypoallergenic • Gluten Free • Casein Free</strong>
+                        <strong>Gluten Free • Casein Free • Lactose Free • Soy Free</strong>
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#thanh-phan" class="bg-brand-navy text-white text-lg font-bold py-4 px-8 rounded-full shadow-lg hover:bg-brand-blue transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto">
+                            <i class="fas fa-flask"></i>
+                            Xem Thành Phần
+                        </a>
                         <a href="https://www.facebook.com/profile.php?id=61582136323865" target="_blank" rel="noopener" class="bg-white text-brand-navy border-2 border-brand-gold text-lg font-bold py-4 px-8 rounded-full hover:bg-brand-gold hover:text-white transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto shadow-md group">
                             <i class="fas fa-comments animate-pulse"></i> 
                             Tư vấn
@@ -293,9 +297,9 @@
                     </div>
 
                     <div class="pt-4 flex flex-wrap justify-center lg:justify-start gap-3 text-sm font-bold text-brand-navy/80">
-                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-shield-alt text-brand-blue"></i> Dị Ứng</div>
-                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-brain text-purple-500"></i> Phát Triển</div>
-                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-child text-brand-gold"></i> Special Needs</div>
+                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-shield-alt text-brand-blue"></i> Tiêu Hóa Êm Dịu</div>
+                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-capsules text-purple-500"></i> 23 Vitamin &amp; Khoáng</div>
+                        <div class="flex items-center gap-2 bg-white/80 px-4 py-2 rounded-xl border border-blue-50 shadow-sm"><i class="fas fa-leaf text-green-500"></i> Không Đường Bổ Sung</div>
                     </div>
                 </div>
                 
@@ -305,7 +309,7 @@
                     <div class="relative inline-block">
                         <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png" 
                              onerror="this.src='https://placehold.co/600x600/e0fbfc/1a4f8a?text=CareMIL+Product&font=baloo2'" 
-                             alt="Hộp sữa CareMIL - Plant Based" 
+                             alt="Hộp bột dinh dưỡng CareMIL - Plant Based" 
                              class="w-full h-auto max-h-[350px] lg:max-h-[500px] object-contain drop-shadow-2xl transform hover:scale-105 transition duration-500 relative z-10">
                         
                         <!-- Sachet Image -->
@@ -594,7 +598,7 @@
                     <div class="relative inline-block">
                         <img src="https://caremil.dawnbridge.vn/wp-content/uploads/2025/12/Hop-sua.png"
                              onerror="this.src='https://placehold.co/600x600/e0fbfc/1a4f8a?text=CareMIL+Product&font=baloo2'"
-                             alt="Hộp sữa CareMIL - Plant Based"
+                             alt="Hộp bột dinh dưỡng CareMIL - Plant Based"
                              class="w-full h-auto max-h-[340px] lg:max-h-[460px] object-contain drop-shadow-2xl transform hover:scale-105 transition duration-500 relative z-10">
 
                         <!-- Sachet Image -->
@@ -886,12 +890,12 @@
     <section id="huong-dan" class="py-12 lg:py-24 bg-white relative overflow-hidden">
         <!-- ... same content as before ... -->
         <div class="container mx-auto px-6 text-center relative z-10">
-            <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-3 lg:mb-4 reveal">Pha Sữa Đúng Chuẩn</h2>
-            <p class="text-sm lg:text-lg text-gray-500 mb-8 lg:mb-16 max-w-2xl mx-auto reveal">4 bước đơn giản để có ly sữa thơm ngon.</p>
+            <h2 class="text-2xl md:text-3xl lg:text-5xl font-display font-black text-brand-navy mb-3 lg:mb-4 reveal">Pha Chế Đúng Chuẩn</h2>
+            <p class="text-sm lg:text-lg text-gray-500 mb-8 lg:mb-16 max-w-2xl mx-auto reveal">4 bước đơn giản để có ly thức uống dinh dưỡng thơm ngon.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
                 <div class="bg-brand-cream rounded-[20px] lg:rounded-[30px] p-6 lg:p-8 border-4 border-white shadow-soft group reveal delay-100"><div class="w-16 h-16 lg:w-20 lg:h-20 mx-auto bg-blue-100 rounded-full flex items-center justify-center text-2xl lg:text-3xl text-brand-blue mb-4 lg:mb-6"><i class="fas fa-hands-wash"></i></div><div class="inline-block bg-brand-blue text-white text-xs lg:text-sm font-bold px-3 py-1 rounded-full mb-3">Bước 1</div><h3 class="text-lg lg:text-xl font-display font-bold text-brand-navy mb-2">Vệ Sinh</h3><p class="text-gray-500 text-sm">Rửa sạch tay và dụng cụ.</p></div>
                 <div class="bg-brand-cream rounded-[20px] lg:rounded-[30px] p-6 lg:p-8 border-4 border-white shadow-soft group reveal delay-200"><div class="w-16 h-16 lg:w-20 lg:h-20 mx-auto bg-pink-100 rounded-full flex items-center justify-center text-2xl lg:text-3xl text-brand-pink mb-4 lg:mb-6"><i class="fas fa-temperature-low"></i></div><div class="inline-block bg-brand-pink text-white text-xs lg:text-sm font-bold px-3 py-1 rounded-full mb-3">Bước 2</div><h3 class="text-lg lg:text-xl font-display font-bold text-brand-navy mb-2">Nước Ấm</h3><p class="text-gray-500 text-sm">Đun sôi 5 phút, để nguội 45°C.</p></div>
-                <div class="bg-brand-cream rounded-[20px] lg:rounded-[30px] p-6 lg:p-8 border-4 border-white shadow-soft group reveal delay-300"><div class="w-16 h-16 lg:w-20 lg:h-20 mx-auto bg-yellow-100 rounded-full flex items-center justify-center text-2xl lg:text-3xl text-brand-gold mb-4 lg:mb-6"><span class="font-black font-sans">x3</span></div><div class="inline-block bg-brand-gold text-white text-xs lg:text-sm font-bold px-3 py-1 rounded-full mb-3">Bước 3</div><h3 class="text-lg lg:text-xl font-display font-bold text-brand-navy mb-2">Pha Sữa</h3><p class="text-gray-500 text-sm">3 muỗng (36g) + 180ml nước.</p></div>
+                <div class="bg-brand-cream rounded-[20px] lg:rounded-[30px] p-6 lg:p-8 border-4 border-white shadow-soft group reveal delay-300"><div class="w-16 h-16 lg:w-20 lg:h-20 mx-auto bg-yellow-100 rounded-full flex items-center justify-center text-2xl lg:text-3xl text-brand-gold mb-4 lg:mb-6"><span class="font-black font-sans">x3</span></div><div class="inline-block bg-brand-gold text-white text-xs lg:text-sm font-bold px-3 py-1 rounded-full mb-3">Bước 3</div><h3 class="text-lg lg:text-xl font-display font-bold text-brand-navy mb-2">Pha Bột</h3><p class="text-gray-500 text-sm">3 muỗng (36g) + 180ml nước.</p></div>
                 <div class="bg-brand-cream rounded-[20px] lg:rounded-[30px] p-6 lg:p-8 border-4 border-white shadow-soft group reveal delay-400"><div class="w-16 h-16 lg:w-20 lg:h-20 mx-auto bg-green-100 rounded-full flex items-center justify-center text-2xl lg:text-3xl text-green-500 mb-4 lg:mb-6"><i class="fas fa-mug-hot"></i></div><div class="inline-block bg-green-500 text-white text-xs lg:text-sm font-bold px-3 py-1 rounded-full mb-3">Bước 4</div><h3 class="text-lg lg:text-xl font-display font-bold text-brand-navy mb-2">Hoàn Tất</h3><p class="text-gray-500 text-sm">Khuấy đều và dùng ngay.</p></div>
             </div>
         </div>
