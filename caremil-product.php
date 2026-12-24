@@ -755,27 +755,53 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
-                <!-- Card 1 -->
+                <!-- Card 1: L-lysine -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-brand-blue hover:-translate-y-2 transition duration-300 reveal delay-100 flex flex-col items-center text-center">
                     <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center text-4xl mb-5 text-brand-blue shadow-inner"><i class="fas fa-smile-beam"></i></div>
                     <h3 class="text-2xl font-display font-bold text-brand-blue mb-1">L-lysine</h3>
-                    <span class="inline-block text-[11px] font-bold text-brand-navy bg-blue-50 px-3 py-1 rounded-full mb-5">67 mg / 100g · 24,1 mg / 36g</span>
-                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Hấp Thu &amp; Tạo Collagen:</strong> Hỗ trợ hấp thu Canxi hiệu quả và tham gia tổng hợp collagen tự nhiên.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Phát Triển Khối Cơ:</strong> Góp phần tổng hợp protein, xây dựng cơ bắp và nền tảng thể chất.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Cân Bằng &amp; Ăn Ngon:</strong> Đồng hành cùng cảm giác ăn ngon miệng và tinh thần thoải mái hằng ngày.</span></li></ul>
+                    <p class="text-xs font-semibold text-gray-500 mb-2">Acid amin thiết yếu cho hấp thu Canxi &amp; tăng trưởng</p>
+                    <span class="inline-block text-[11px] font-bold text-brand-navy bg-blue-50 px-3 py-1 rounded-full mb-4">67,0 mg / 100g · 24,1 mg / 36g</span>
+                    <p class="text-xs lg:text-sm text-gray-600 text-left leading-relaxed mb-4">
+                        L-lysine là acid amin thiết yếu cơ thể không tự tổng hợp được, tham gia tổng hợp collagen, hỗ trợ hấp thu Canxi và phát triển khối cơ (lượng ghi riêng chưa tính lysine có sẵn trong protein đậu Hà Lan).
+                    </p>
+                    <ul class="text-left space-y-2.5 w-full text-xs lg:text-sm">
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Hỗ trợ tăng cường hấp thu Canxi &amp; tạo collagen</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Góp phần phát triển cơ bắp và cảm giác ăn ngon</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Đồng hành cân bằng cảm xúc trong sinh hoạt hằng ngày</span></li>
+                    </ul>
                 </div>
-                <!-- Card 2 -->
+
+                <!-- Card 2: Choline -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-blue-600 hover:-translate-y-2 transition duration-300 reveal delay-200 flex flex-col items-center text-center transform lg:scale-105 z-10 relative">
                     <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-brand-gold text-brand-navy text-xs font-bold px-4 py-1 rounded-full shadow-md">QUAN TRỌNG CHO NÃO BỘ</div>
                     <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center text-4xl mb-5 text-white shadow-lg"><i class="fas fa-brain"></i></div>
                     <h3 class="text-2xl font-display font-bold text-blue-800 mb-1">Choline</h3>
-                    <span class="inline-block text-[11px] font-bold text-blue-800 bg-blue-50 px-3 py-1 rounded-full mb-5">150 mg / 100g · 54 mg / 36g</span>
-                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Kết Nối &amp; Vận Động:</strong> Tham gia tổng hợp acetylcholine, hỗ trợ dẫn truyền thần kinh và phối hợp vận động.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Trí Nhớ &amp; Tập Trung:</strong> Góp phần nuôi dưỡng tế bào não bộ, hỗ trợ khả năng ghi nhớ và tiếp thu ở trẻ.</span></li></ul>
+                    <p class="text-xs font-semibold text-gray-500 mb-2">Tiền chất dẫn truyền thần kinh &amp; phát triển não bộ</p>
+                    <span class="inline-block text-[11px] font-bold text-blue-800 bg-blue-50 px-3 py-1 rounded-full mb-4">150,0 mg / 100g · 54,0 mg / 36g</span>
+                    <p class="text-xs lg:text-sm text-gray-600 text-left leading-relaxed mb-4">
+                        Choline (dạng Choline Bitartrate trên nhãn CareMIL) tham gia cấu tạo màng tế bào và tổng hợp acetylcholine — chất dẫn truyền thần kinh liên quan đến trí nhớ, học tập, kiểm soát vận động và sự tập trung ở trẻ.
+                    </p>
+                    <ul class="text-left space-y-2.5 w-full text-xs lg:text-sm">
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Hỗ trợ cân bằng kết nối và dẫn truyền thần kinh</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Đồng hành cùng kỹ năng vận động và khả năng tập trung</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Góp phần vào nền tảng dinh dưỡng não bộ cho trẻ nhỏ</span></li>
+                    </ul>
                 </div>
-                <!-- Card 3 -->
+
+                <!-- Card 3: L-glutamine -->
                 <div class="bg-white rounded-[30px] p-8 shadow-xl border-t-4 border-purple-500 hover:-translate-y-2 transition duration-300 reveal delay-300 flex flex-col items-center text-center">
                     <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center text-4xl mb-5 text-purple-600 shadow-inner"><i class="fas fa-shield-alt"></i></div>
                     <h3 class="text-2xl font-display font-bold text-purple-600 mb-1">L-glutamine</h3>
-                    <span class="inline-block text-[11px] font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full mb-5">5.000 mg / 100g · 1.800 mg / 36g</span>
-                    <ul class="text-left space-y-3 w-full text-sm lg:text-base"><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Miễn Dịch Tự Nhiên:</strong> Góp phần củng cố hàng rào bảo vệ tự nhiên của cơ thể.</span></li><li class="flex items-start gap-3 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span><strong>Nuôi Dưỡng Niêm Mạc Ruột:</strong> Nguồn năng lượng ưu tiên giúp duy trì cấu trúc thành ruột khỏe mạnh và êm dịu.</span></li></ul>
+                    <p class="text-xs font-semibold text-gray-500 mb-2">Nguồn năng lượng ưu tiên cho niêm mạc ruột &amp; miễn dịch</p>
+                    <span class="inline-block text-[11px] font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full mb-4">5.000 mg / 100g · 1.800 mg / 36g</span>
+                    <p class="text-xs lg:text-sm text-gray-600 text-left leading-relaxed mb-4">
+                        L-glutamine là acid amin dồi dào nhất trong cơ thể, đóng vai trò quan trọng trong việc duy trì cấu trúc hàng rào niêm mạc ruột, hỗ trợ hệ thống miễn dịch tự nhiên, phát triển cơ bắp và phục hồi thể chất.
+                    </p>
+                    <ul class="text-left space-y-2.5 w-full text-xs lg:text-sm">
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Hỗ trợ bảo vệ toàn vẹn niêm mạc tiêu hóa</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Đồng hành cùng hệ miễn dịch khỏe mạnh</span></li>
+                        <li class="flex items-start gap-2.5 text-gray-600"><i class="fas fa-check-circle text-brand-gold mt-1 flex-shrink-0"></i><span>Góp phần phát triển khối cơ và cân nặng lành mạnh</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
